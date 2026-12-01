@@ -1,6 +1,110 @@
 {
   "closed": [
     {
+      "entry_date": "2026-11-28",
+      "entry_price": 424.54,
+      "exit_date": "2026-12-01",
+      "exit_price": 427.78,
+      "return_pct": 0.76,
+      "symbol": "AMD"
+    },
+    {
+      "entry_date": "2026-11-26",
+      "entry_price": 244.43,
+      "exit_date": "2026-12-01",
+      "exit_price": 258.74,
+      "return_pct": 5.85,
+      "symbol": "AMZN"
+    },
+    {
+      "entry_date": "2026-11-28",
+      "entry_price": 312.34,
+      "exit_date": "2026-12-01",
+      "exit_price": 324.3,
+      "return_pct": 3.83,
+      "symbol": "AVGO"
+    },
+    {
+      "entry_date": "2026-11-28",
+      "entry_price": 107.04,
+      "exit_date": "2026-12-01",
+      "exit_price": 103.91,
+      "return_pct": -2.92,
+      "symbol": "COIN"
+    },
+    {
+      "entry_date": "2026-11-24",
+      "entry_price": 208.97,
+      "exit_date": "2026-12-01",
+      "exit_price": 235.24,
+      "return_pct": 12.57,
+      "symbol": "CRWD"
+    },
+    {
+      "entry_date": "2026-11-28",
+      "entry_price": 2.6,
+      "exit_date": "2026-12-01",
+      "exit_price": 2.75,
+      "return_pct": 5.77,
+      "symbol": "LCID"
+    },
+    {
+      "entry_date": "2026-11-28",
+      "entry_price": 5.59,
+      "exit_date": "2026-12-01",
+      "exit_price": 5.77,
+      "return_pct": 3.22,
+      "symbol": "MARA"
+    },
+    {
+      "entry_date": "2026-11-26",
+      "entry_price": 489.93,
+      "exit_date": "2026-12-01",
+      "exit_price": 487.2,
+      "return_pct": -0.56,
+      "symbol": "MSFT"
+    },
+    {
+      "entry_date": "2026-11-26",
+      "entry_price": 79.96,
+      "exit_date": "2026-12-01",
+      "exit_price": 79.55,
+      "return_pct": -0.51,
+      "symbol": "MSTR"
+    },
+    {
+      "entry_date": "2026-11-28",
+      "entry_price": 646.95,
+      "exit_date": "2026-12-01",
+      "exit_price": 690.46,
+      "return_pct": 6.73,
+      "symbol": "MU"
+    },
+    {
+      "entry_date": "2026-11-28",
+      "entry_price": 23.76,
+      "exit_date": "2026-12-01",
+      "exit_price": 23.78,
+      "return_pct": 0.08,
+      "symbol": "SMCI"
+    },
+    {
+      "entry_date": "2026-11-28",
+      "entry_price": 13.37,
+      "exit_date": "2026-12-01",
+      "exit_price": 13.48,
+      "return_pct": 0.82,
+      "symbol": "SOFI"
+    },
+    {
+      "entry_date": "2026-11-26",
+      "entry_price": 127.44,
+      "exit_date": "2026-12-01",
+      "exit_price": 137.92,
+      "return_pct": 8.22,
+      "symbol": "SPCX"
+    },
+    {
       "entry_date": "2026-11-26",
       "entry_price": 172.15,
       "exit_date": "2026-11-28",
@@ -1099,102 +1203,18 @@
   ],
   "open": [
     {
-      "entry_date": "2026-11-28",
-      "entry_price": 424.54,
-      "mark_price": 424.54,
+      "entry_date": "2026-12-01",
+      "entry_price": 95.94,
+      "mark_price": 95.94,
       "return_pct": 0.0,
-      "symbol": "AMD"
-    },
-    {
-      "entry_date": "2026-11-28",
-      "entry_price": 312.34,
-      "mark_price": 312.34,
-      "return_pct": 0.0,
-      "symbol": "AVGO"
-    },
-    {
-      "entry_date": "2026-11-28",
-      "entry_price": 107.04,
-      "mark_price": 107.04,
-      "return_pct": 0.0,
-      "symbol": "COIN"
+      "symbol": "KO"
     },
     {
       "entry_date": "2026-11-28",
       "entry_price": 26.34,
-      "mark_price": 26.34,
-      "return_pct": 0.0,
+      "mark_price": 25.57,
+      "return_pct": -2.92,
       "symbol": "GME"
-    },
-    {
-      "entry_date": "2026-11-28",
-      "entry_price": 2.6,
-      "mark_price": 2.6,
-      "return_pct": 0.0,
-      "symbol": "LCID"
-    },
-    {
-      "entry_date": "2026-11-28",
-      "entry_price": 5.59,
-      "mark_price": 5.59,
-      "return_pct": 0.0,
-      "symbol": "MARA"
-    },
-    {
-      "entry_date": "2026-11-28",
-      "entry_price": 646.95,
-      "mark_price": 646.95,
-      "return_pct": 0.0,
-      "symbol": "MU"
-    },
-    {
-      "entry_date": "2026-11-28",
-      "entry_price": 23.76,
-      "mark_price": 23.76,
-      "return_pct": 0.0,
-      "symbol": "SMCI"
-    },
-    {
-      "entry_date": "2026-11-28",
-      "entry_price": 13.37,
-      "mark_price": 13.37,
-      "return_pct": 0.0,
-      "symbol": "SOFI"
-    },
-    {
-      "entry_date": "2026-11-26",
-      "entry_price": 244.43,
-      "mark_price": 254.12,
-      "return_pct": 3.96,
-      "symbol": "AMZN"
-    },
-    {
-      "entry_date": "2026-11-26",
-      "entry_price": 489.93,
-      "mark_price": 492.85,
-      "return_pct": 0.6,
-      "symbol": "MSFT"
-    },
-    {
-      "entry_date": "2026-11-26",
-      "entry_price": 79.96,
-      "mark_price": 81.62,
-      "return_pct": 2.08,
-      "symbol": "MSTR"
-    },
-    {
-      "entry_date": "2026-11-26",
-      "entry_price": 127.44,
-      "mark_price": 133.59,
-      "return_pct": 4.83,
-      "symbol": "SPCX"
-    },
-    {
-      "entry_date": "2026-11-24",
-      "entry_price": 208.97,
-      "mark_price": 217.2,
-      "return_pct": 3.94,
-      "symbol": "CRWD"
     }
   ]
 }
