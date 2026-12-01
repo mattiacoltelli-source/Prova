@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T09:05:38.207818+00:00",
+  "generated_at": "2026-12-01T10:11:25.061934+00:00",
   "thresholds": {
     "volume_ratio": 2.0,
     "gap_pct": 4.0,
@@ -553,6 +553,20 @@
       "flagged": false
     },
     {
+      "symbol": "ETH-USD",
+      "name": "Ethereum USD",
+      "currency": "USD",
+      "price": 1702.8,
+      "change_pct": 2.35,
+      "volume": 12657944576,
+      "average_volume": 12485706029,
+      "volume_ratio": 1.01,
+      "gap_pct": 0.01,
+      "recent_high": 2100.6106,
+      "breakout_pct": -18.94,
+      "flagged": false
+    },
+    {
       "symbol": "UBER",
       "name": "Uber Technologies, Inc.",
       "currency": "USD",
@@ -581,31 +595,17 @@
       "flagged": false
     },
     {
-      "symbol": "ETH-USD",
-      "name": "Ethereum USD",
-      "currency": "USD",
-      "price": 1708.73,
-      "change_pct": 3.74,
-      "volume": 12209312768,
-      "average_volume": 12485706029,
-      "volume_ratio": 0.98,
-      "gap_pct": 0.01,
-      "recent_high": 2100.6106,
-      "breakout_pct": -18.66,
-      "flagged": false
-    },
-    {
       "symbol": "BTC-USD",
       "name": "Bitcoin USD",
       "currency": "USD",
-      "price": 60977.02,
-      "change_pct": 3.02,
-      "volume": 33408446464,
+      "price": 60868.09,
+      "change_pct": 2.1,
+      "volume": 34043897856,
       "average_volume": 34540580637,
-      "volume_ratio": 0.97,
+      "volume_ratio": 0.99,
       "gap_pct": 0.01,
       "recent_high": 74703.4531,
-      "breakout_pct": -18.37,
+      "breakout_pct": -18.52,
       "flagged": false
     },
     {
@@ -780,14 +780,14 @@
       "symbol": "SOL-USD",
       "name": "Solana USD",
       "currency": "USD",
-      "price": 73.52,
-      "change_pct": 3.29,
-      "volume": 2309714432,
+      "price": 73.34,
+      "change_pct": 2.34,
+      "volume": 2310577664,
       "average_volume": 2842116590,
       "volume_ratio": 0.81,
       "gap_pct": 0.0,
       "recent_high": 85.6017,
-      "breakout_pct": -14.11,
+      "breakout_pct": -14.32,
       "flagged": false
     },
     {
