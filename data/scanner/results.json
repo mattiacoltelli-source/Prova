@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T05:02:25.056227+00:00",
+  "generated_at": "2026-12-01T07:39:17.071001+00:00",
   "thresholds": {
     "volume_ratio": 2.0,
     "gap_pct": 4.0,
@@ -497,6 +497,20 @@
       "flagged": false
     },
     {
+      "symbol": "6324.T",
+      "name": "HARMONIC DRIVE SYSTEMS",
+      "currency": "JPY",
+      "price": 4458.0,
+      "change_pct": 3.79,
+      "volume": 1973100,
+      "average_volume": 1863458,
+      "volume_ratio": 1.06,
+      "gap_pct": 1.42,
+      "recent_high": 5263.0,
+      "breakout_pct": -15.3,
+      "flagged": false
+    },
+    {
       "symbol": "PG",
       "name": "Procter & Gamble Company (The)",
       "currency": "USD",
@@ -564,6 +578,34 @@
       "gap_pct": 2.66,
       "recent_high": 278.01,
       "breakout_pct": -14.9,
+      "flagged": false
+    },
+    {
+      "symbol": "BTC-USD",
+      "name": "Bitcoin USD",
+      "currency": "USD",
+      "price": 60617.03,
+      "change_pct": 1.67,
+      "volume": 33403686912,
+      "average_volume": 34540580637,
+      "volume_ratio": 0.97,
+      "gap_pct": 0.01,
+      "recent_high": 74703.4531,
+      "breakout_pct": -18.86,
+      "flagged": false
+    },
+    {
+      "symbol": "ETH-USD",
+      "name": "Ethereum USD",
+      "currency": "USD",
+      "price": 1700.5,
+      "change_pct": 2.32,
+      "volume": 11866831872,
+      "average_volume": 12485706029,
+      "volume_ratio": 0.95,
+      "gap_pct": 0.01,
+      "recent_high": 2100.6106,
+      "breakout_pct": -19.05,
       "flagged": false
     },
     {
@@ -665,6 +707,20 @@
       "flagged": false
     },
     {
+      "symbol": "6481.T",
+      "name": "THK CO LTD",
+      "currency": "JPY",
+      "price": 4729.0,
+      "change_pct": 1.98,
+      "volume": 1278300,
+      "average_volume": 1490505,
+      "volume_ratio": 0.86,
+      "gap_pct": 0.37,
+      "recent_high": 5781.0,
+      "breakout_pct": -18.2,
+      "flagged": false
+    },
+    {
       "symbol": "CVNA",
       "name": "Carvana Co.",
       "currency": "USD",
@@ -721,6 +777,20 @@
       "flagged": false
     },
     {
+      "symbol": "SOL-USD",
+      "name": "Solana USD",
+      "currency": "USD",
+      "price": 73.17,
+      "change_pct": 2.11,
+      "volume": 2324034048,
+      "average_volume": 2842116590,
+      "volume_ratio": 0.82,
+      "gap_pct": 0.0,
+      "recent_high": 85.6017,
+      "breakout_pct": -14.52,
+      "flagged": false
+    },
+    {
       "symbol": "AMC",
       "name": "AMC Entertainment Holdings, Inc",
       "currency": "USD",
@@ -746,20 +816,6 @@
       "gap_pct": -2.11,
       "recent_high": 209.98,
       "breakout_pct": -27.35,
-      "flagged": false
-    },
-    {
-      "symbol": "6324.T",
-      "name": "HARMONIC DRIVE SYSTEMS",
-      "currency": "JPY",
-      "price": 4484.0,
-      "change_pct": 4.4,
-      "volume": 1413200,
-      "average_volume": 1863458,
-      "volume_ratio": 0.76,
-      "gap_pct": 1.42,
-      "recent_high": 5263.0,
-      "breakout_pct": -14.8,
       "flagged": false
     },
     {
@@ -831,34 +887,7 @@
       "recent_high": 43.24,
       "breakout_pct": -4.86,
       "flagged": false
-    },
-    {
-      "symbol": "6481.T",
-      "name": "THK CO LTD",
-      "currency": "JPY",
-      "price": 4724.0,
-      "change_pct": 1.88,
-      "volume": 737700,
-      "average_volume": 1490505,
-      "volume_ratio": 0.49,
-      "gap_pct": 0.37,
-      "recent_high": 5781.0,
-      "breakout_pct": -18.28,
-      "flagged": false
     }
   ],
-  "errors": [
-    {
-      "symbol": "BTC-USD",
-      "error": "Campi essenziali mancanti per BTC-USD"
-    },
-    {
-      "symbol": "ETH-USD",
-      "error": "Campi essenziali mancanti per ETH-USD"
-    },
-    {
-      "symbol": "SOL-USD",
-      "error": "Campi essenziali mancanti per SOL-USD"
-    }
-  ]
+  "errors": []
 }
