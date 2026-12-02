@@ -1,27 +1,27 @@
-# Analisi errori — aggiornato al 2026-11-15T15:25:05.392494+00:00
+# Analisi errori — aggiornato al 2026-12-02T05:28:05.317105+00:00
 
-**Previsioni valutate: 255 — accuratezza complessiva: 36.9%**
+**Previsioni valutate: 271 — accuratezza complessiva: 35.8%**
 
 ## Per asset
 
 | Asset | Valutate | Corrette | Accuratezza |
 |---|---|---|---|
-| AAPL | 94 | 42 | 44.7% |
-| AMD | 37 | 7 | 18.9% |
-| MU | 29 | 9 | 31.0% |
-| NVDA | 95 | 36 | 37.9% |
+| AAPL | 98 | 44 | 44.9% |
+| AMD | 41 | 8 | 19.5% |
+| MU | 33 | 9 | 27.3% |
+| NVDA | 99 | 36 | 36.4% |
 
 ## Per classe prevista
 
 | Prevista | N. volte | Corrette | Accuratezza |
 |---|---|---|---|
-| UP | 77 | 18 | 23.4% |
-| DOWN | 18 | 4 | 22.2% |
-| FLAT | 160 | 72 | 45.0% |
+| UP | 86 | 19 | 22.1% |
+| DOWN | 19 | 5 | 26.3% |
+| FLAT | 166 | 73 | 44.0% |
 
 ## Pattern osservati
 
-- **DOWN** prevista meno spesso di quanto accada davvero: 7.1% delle previsioni contro 28.2% delle volte in cui si è verificata realmente.
+- **DOWN** prevista meno spesso di quanto accada davvero: 7.0% delle previsioni contro 30.3% delle volte in cui si è verificata realmente.
 
 ## Confidence
 
