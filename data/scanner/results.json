@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:40:10.023357+00:00",
+  "generated_at": "2026-12-02T14:24:36.807204+00:00",
   "thresholds": {
     "volume_ratio": 2.0,
     "gap_pct": 4.0,
@@ -651,20 +651,6 @@
       "flagged": false
     },
     {
-      "symbol": "BTC-USD",
-      "name": "Bitcoin USD",
-      "currency": "USD",
-      "price": 59921.34,
-      "change_pct": -2.0,
-      "volume": 26045470720,
-      "average_volume": 34899523707,
-      "volume_ratio": 0.75,
-      "gap_pct": 0.02,
-      "recent_high": 74115.2188,
-      "breakout_pct": -19.15,
-      "flagged": false
-    },
-    {
       "symbol": "AXP",
       "name": "American Express Company",
       "currency": "USD",
@@ -690,6 +676,34 @@
       "gap_pct": 0.01,
       "recent_high": 78.48,
       "breakout_pct": -7.06,
+      "flagged": false
+    },
+    {
+      "symbol": "BTC-USD",
+      "name": "Bitcoin USD",
+      "currency": "USD",
+      "price": 59350.73,
+      "change_pct": -2.74,
+      "volume": 25988591616,
+      "average_volume": 34899523707,
+      "volume_ratio": 0.74,
+      "gap_pct": 0.02,
+      "recent_high": 74115.2188,
+      "breakout_pct": -19.92,
+      "flagged": false
+    },
+    {
+      "symbol": "SOL-USD",
+      "name": "Solana USD",
+      "currency": "USD",
+      "price": 71.91,
+      "change_pct": -2.2,
+      "volume": 2066501760,
+      "average_volume": 2843887134,
+      "volume_ratio": 0.73,
+      "gap_pct": 0.0,
+      "recent_high": 83.6991,
+      "breakout_pct": -14.09,
       "flagged": false
     },
     {
@@ -752,28 +766,14 @@
       "symbol": "ETH-USD",
       "name": "Ethereum USD",
       "currency": "USD",
-      "price": 1680.37,
-      "change_pct": -2.01,
-      "volume": 8982620160,
+      "price": 1661.54,
+      "change_pct": -2.66,
+      "volume": 8880260096,
       "average_volume": 12594079520,
       "volume_ratio": 0.71,
       "gap_pct": 0.02,
       "recent_high": 2063.394,
-      "breakout_pct": -18.56,
-      "flagged": false
-    },
-    {
-      "symbol": "SOL-USD",
-      "name": "Solana USD",
-      "currency": "USD",
-      "price": 72.38,
-      "change_pct": -2.0,
-      "volume": 2031939328,
-      "average_volume": 2843887134,
-      "volume_ratio": 0.71,
-      "gap_pct": 0.0,
-      "recent_high": 83.6991,
-      "breakout_pct": -13.52,
+      "breakout_pct": -19.48,
       "flagged": false
     },
     {
