@@ -1,126 +1,126 @@
 {
   "account_number": "PA3GQKP6W",
-  "buying_power": "346803.22",
+  "buying_power": "347058.59",
   "cash": "65655.86",
-  "equity": "98118.01",
-  "portfolio_value": "98118.01",
+  "equity": "98219.51",
+  "portfolio_value": "98219.51",
   "positions": [
     {
       "avg_entry_price": "252.209",
-      "current_price": "261.36",
-      "market_value": "2613.6",
+      "current_price": "261.92",
+      "market_value": "2619.2",
       "qty": "10",
       "symbol": "AMZN",
-      "unrealized_pl": "91.51",
-      "unrealized_plpc": "0.03628"
+      "unrealized_pl": "97.11",
+      "unrealized_plpc": "0.0385"
     },
     {
       "avg_entry_price": "27.05",
-      "current_price": "25.51",
-      "market_value": "2397.94",
+      "current_price": "25.6196",
+      "market_value": "2408.2424",
       "qty": "94",
       "symbol": "GME",
-      "unrealized_pl": "-144.76",
-      "unrealized_plpc": "-0.05693"
+      "unrealized_pl": "-134.4576",
+      "unrealized_plpc": "-0.05288"
     },
     {
       "avg_entry_price": "223.319091",
-      "current_price": "230.03",
-      "market_value": "2530.33",
+      "current_price": "232.87",
+      "market_value": "2561.57",
       "qty": "11",
       "symbol": "HON",
-      "unrealized_pl": "73.819999",
-      "unrealized_plpc": "0.03005"
+      "unrealized_pl": "105.059999",
+      "unrealized_plpc": "0.04277"
     },
     {
       "avg_entry_price": "96.08",
-      "current_price": "94.88",
-      "market_value": "2468.766145",
+      "current_price": "95.415",
+      "market_value": "2482.68678",
       "qty": "26.019879267",
       "symbol": "KO",
-      "unrealized_pl": "-31.223855",
-      "unrealized_plpc": "-0.01249"
+      "unrealized_pl": "-17.30322",
+      "unrealized_plpc": "-0.00692"
     },
     {
       "avg_entry_price": "531.6",
-      "current_price": "529.02",
-      "market_value": "2487.856866",
+      "current_price": "521.065",
+      "market_value": "2450.446368",
       "qty": "4.702765237",
       "symbol": "LIN",
-      "unrealized_pl": "-12.133134",
-      "unrealized_plpc": "-0.00485"
+      "unrealized_pl": "-49.543632",
+      "unrealized_plpc": "-0.01982"
     },
     {
       "avg_entry_price": "1402.14",
-      "current_price": "1385",
-      "market_value": "2469.429692",
+      "current_price": "1413.045",
+      "market_value": "2519.433414",
       "qty": "1.782981727",
       "symbol": "LLY",
-      "unrealized_pl": "-30.560307",
-      "unrealized_plpc": "-0.01222"
+      "unrealized_pl": "19.443415",
+      "unrealized_plpc": "0.00778"
     },
     {
       "avg_entry_price": "89.576612",
-      "current_price": "84.68",
-      "market_value": "2363.330666",
+      "current_price": "87.655",
+      "market_value": "2446.35982",
       "qty": "27.908959215",
       "symbol": "NEE",
-      "unrealized_pl": "-136.659345",
-      "unrealized_plpc": "-0.05466"
+      "unrealized_pl": "-53.630191",
+      "unrealized_plpc": "-0.02145"
     },
     {
       "avg_entry_price": "40.309016",
-      "current_price": "40.97",
-      "market_value": "2499.17",
+      "current_price": "41.02",
+      "market_value": "2502.22",
       "qty": "61",
       "symbol": "NVO",
-      "unrealized_pl": "40.320024",
-      "unrealized_plpc": "0.0164"
+      "unrealized_pl": "43.370024",
+      "unrealized_plpc": "0.01764"
     },
     {
       "avg_entry_price": "59.79",
-      "current_price": "59.44",
-      "market_value": "2485.355504",
+      "current_price": "59.255",
+      "market_value": "2477.620128",
       "qty": "41.812844957",
       "symbol": "O",
-      "unrealized_pl": "-14.634496",
-      "unrealized_plpc": "-0.00585"
+      "unrealized_pl": "-22.369872",
+      "unrealized_plpc": "-0.00895"
     },
     {
       "avg_entry_price": "169.17",
-      "current_price": "172.38",
-      "market_value": "2547.427299",
+      "current_price": "173.86",
+      "market_value": "2569.298702",
       "qty": "14.777974818",
       "symbol": "PG",
-      "unrealized_pl": "47.437299",
-      "unrealized_plpc": "0.01897"
+      "unrealized_pl": "69.308702",
+      "unrealized_plpc": "0.02772"
     },
     {
       "avg_entry_price": "229.662727",
-      "current_price": "235.61",
-      "market_value": "2591.71",
+      "current_price": "229.55",
+      "market_value": "2525.05",
       "qty": "11",
       "symbol": "PGR",
-      "unrealized_pl": "65.420003",
-      "unrealized_plpc": "0.0259"
+      "unrealized_pl": "-1.239997",
+      "unrealized_plpc": "-0.00049"
     },
     {
       "avg_entry_price": "46.124259",
-      "current_price": "47.24",
-      "market_value": "2550.96",
+      "current_price": "47.385",
+      "market_value": "2558.79",
       "qty": "54",
       "symbol": "VZ",
-      "unrealized_pl": "60.250014",
-      "unrealized_plpc": "0.02419"
+      "unrealized_pl": "68.080014",
+      "unrealized_plpc": "0.02733"
     },
     {
       "avg_entry_price": "130.990658",
-      "current_price": "128.7",
-      "market_value": "2456.27221",
+      "current_price": "127.97",
+      "market_value": "2442.339975",
       "qty": "19.085254159",
       "symbol": "WMT",
-      "unrealized_pl": "-43.71779",
-      "unrealized_plpc": "-0.01749"
+      "unrealized_pl": "-57.650025",
+      "unrealized_plpc": "-0.02306"
     }
   ],
   "status": "ACTIVE"

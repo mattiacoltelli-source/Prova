@@ -1,4 +1,4 @@
-# Report accuratezza — aggiornato al 2026-12-02T16:05:12.811277+00:00
+# Report accuratezza — aggiornato al 2026-12-03T02:59:07.875195+00:00
 
 **Previsioni valutate: 271 — accuratezza complessiva: 35.8%**
 
