@@ -1,11 +1,25 @@
 {
-  "generated_at": "2026-12-04T22:10:08.678462+00:00",
+  "generated_at": "2026-12-04T23:49:21.265273+00:00",
   "thresholds": {
     "volume_ratio": 2.0,
     "gap_pct": 4.0,
     "breakout_pct": 0.0
   },
   "results": [
+    {
+      "symbol": "SOL-USD",
+      "name": "Solana USD",
+      "currency": "USD",
+      "price": 57.66,
+      "change_pct": -16.01,
+      "volume": 9295493120,
+      "average_volume": 3103396458,
+      "volume_ratio": 3.0,
+      "gap_pct": -0.01,
+      "recent_high": 78.3917,
+      "breakout_pct": -26.45,
+      "flagged": true
+    },
     {
       "symbol": "IONQ",
       "name": "IonQ, Inc.",
@@ -21,6 +35,20 @@
       "flagged": true
     },
     {
+      "symbol": "BTC-USD",
+      "name": "Bitcoin USD",
+      "currency": "USD",
+      "price": 45391.27,
+      "change_pct": -13.96,
+      "volume": 93615628288,
+      "average_volume": 39465583287,
+      "volume_ratio": 2.37,
+      "gap_pct": 0.0,
+      "recent_high": 68377.5391,
+      "breakout_pct": -33.62,
+      "flagged": true
+    },
+    {
       "symbol": "MSTR",
       "name": "Strategy Inc",
       "currency": "USD",
@@ -29,23 +57,23 @@
       "volume": 62682159,
       "average_volume": 26876520,
       "volume_ratio": 2.33,
-      "gap_pct": -0.9,
+      "gap_pct": -0.82,
       "recent_high": 141.17,
       "breakout_pct": -54.38,
       "flagged": true
     },
     {
-      "symbol": "SOL-USD",
-      "name": "Solana USD",
+      "symbol": "ETH-USD",
+      "name": "Ethereum USD",
       "currency": "USD",
-      "price": 60.84,
-      "change_pct": -12.76,
-      "volume": 6375920640,
-      "average_volume": 3103396458,
-      "volume_ratio": 2.05,
-      "gap_pct": -0.01,
-      "recent_high": 78.3917,
-      "breakout_pct": -22.39,
+      "price": 1424.77,
+      "change_pct": -11.59,
+      "volume": 30423814144,
+      "average_volume": 13437738471,
+      "volume_ratio": 2.26,
+      "gap_pct": 0.05,
+      "recent_high": 1933.9482,
+      "breakout_pct": -26.33,
       "flagged": true
     },
     {
@@ -85,7 +113,7 @@
       "volume": 35517236,
       "average_volume": 38713195,
       "volume_ratio": 0.92,
-      "gap_pct": -5.47,
+      "gap_pct": -5.53,
       "recent_high": 827.58,
       "breakout_pct": -12.14,
       "flagged": true
@@ -141,7 +169,7 @@
       "volume": 109094544,
       "average_volume": 128561540,
       "volume_ratio": 0.85,
-      "gap_pct": -5.11,
+      "gap_pct": -5.15,
       "recent_high": 64.06,
       "breakout_pct": -8.66,
       "flagged": true
@@ -231,34 +259,6 @@
       "flagged": true
     },
     {
-      "symbol": "BTC-USD",
-      "name": "Bitcoin USD",
-      "currency": "USD",
-      "price": 48378.9,
-      "change_pct": -9.79,
-      "volume": 77138100224,
-      "average_volume": 39465583287,
-      "volume_ratio": 1.95,
-      "gap_pct": 0.0,
-      "recent_high": 68377.5391,
-      "breakout_pct": -29.25,
-      "flagged": false
-    },
-    {
-      "symbol": "ETH-USD",
-      "name": "Ethereum USD",
-      "currency": "USD",
-      "price": 1504.59,
-      "change_pct": -7.72,
-      "volume": 22958483456,
-      "average_volume": 13437738471,
-      "volume_ratio": 1.71,
-      "gap_pct": 0.05,
-      "recent_high": 1933.9482,
-      "breakout_pct": -22.2,
-      "flagged": false
-    },
-    {
       "symbol": "COIN",
       "name": "Coinbase Global, Inc.",
       "currency": "USD",
@@ -337,7 +337,7 @@
       "volume": 31163145,
       "average_volume": 28022150,
       "volume_ratio": 1.11,
-      "gap_pct": 1.15,
+      "gap_pct": 0.74,
       "recent_high": 14.28,
       "breakout_pct": -13.8,
       "flagged": false
@@ -365,7 +365,7 @@
       "volume": 39843997,
       "average_volume": 37585835,
       "volume_ratio": 1.06,
-      "gap_pct": 0.33,
+      "gap_pct": 0.37,
       "recent_high": 67.49,
       "breakout_pct": -14.09,
       "flagged": false
@@ -575,7 +575,7 @@
       "volume": 7619899,
       "average_volume": 9541780,
       "volume_ratio": 0.8,
-      "gap_pct": 0.17,
+      "gap_pct": 0.52,
       "recent_high": 60.78,
       "breakout_pct": -5.38,
       "flagged": false
@@ -589,7 +589,7 @@
       "volume": 32591754,
       "average_volume": 40832130,
       "volume_ratio": 0.8,
-      "gap_pct": -2.92,
+      "gap_pct": -3.44,
       "recent_high": 7.95,
       "breakout_pct": -36.16,
       "flagged": false
@@ -855,7 +855,7 @@
       "volume": 14616261,
       "average_volume": 22507575,
       "volume_ratio": 0.65,
-      "gap_pct": -1.12,
+      "gap_pct": -1.07,
       "recent_high": 184.885,
       "breakout_pct": -3.77,
       "flagged": false
@@ -869,7 +869,7 @@
       "volume": 7847287,
       "average_volume": 13274775,
       "volume_ratio": 0.59,
-      "gap_pct": -1.77,
+      "gap_pct": -0.84,
       "recent_high": 4.2,
       "breakout_pct": -34.52,
       "flagged": false
