@@ -1,6 +1,14 @@
 {
   "closed": [
     {
+      "entry_date": "2026-12-03",
+      "entry_price": 34.64,
+      "exit_date": "2026-12-04",
+      "exit_price": 31.8688,
+      "return_pct": -8.0,
+      "symbol": "IONQ"
+    },
+    {
       "entry_date": "2026-11-24",
       "entry_price": 349.08,
       "exit_date": "2026-12-03",
@@ -459,6 +467,13 @@
   ],
   "open": [
     {
+      "entry_date": "2026-12-04",
+      "entry_price": 344.08,
+      "mark_price": 344.08,
+      "return_pct": 0.0,
+      "symbol": "AVGO"
+    },
+    {
       "entry_date": "2026-12-03",
       "entry_price": 271.62,
       "mark_price": 271.62,
@@ -471,13 +486,6 @@
       "mark_price": 63.06,
       "return_pct": 0.0,
       "symbol": "INTC"
-    },
-    {
-      "entry_date": "2026-12-03",
-      "entry_price": 34.64,
-      "mark_price": 34.64,
-      "return_pct": 0.0,
-      "symbol": "IONQ"
     },
     {
       "entry_date": "2026-12-03",
