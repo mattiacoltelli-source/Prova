@@ -1,6 +1,38 @@
 {
   "closed": [
     {
+      "entry_date": "2026-12-03",
+      "entry_price": 3.06,
+      "exit_date": "2026-12-05",
+      "exit_price": 3.29,
+      "return_pct": 7.52,
+      "symbol": "AMC"
+    },
+    {
+      "entry_date": "2026-12-03",
+      "entry_price": 70.96,
+      "exit_date": "2026-12-05",
+      "exit_price": 65.2832,
+      "return_pct": -8.0,
+      "symbol": "MSTR"
+    },
+    {
+      "entry_date": "2026-12-03",
+      "entry_price": 65.34,
+      "exit_date": "2026-12-05",
+      "exit_price": 64.56,
+      "return_pct": -1.19,
+      "symbol": "UBER"
+    },
+    {
+      "entry_date": "2026-12-03",
+      "entry_price": 16.86,
+      "exit_date": "2026-12-05",
+      "exit_price": 17.015,
+      "return_pct": 0.92,
+      "symbol": "UPST"
+    },
+    {
       "entry_date": "2026-12-02",
       "entry_price": 151.6115,
       "exit_date": "2026-12-03",
@@ -1219,101 +1251,101 @@
   ],
   "open": [
     {
-      "entry_date": "2026-12-03",
-      "entry_price": 3.06,
-      "mark_price": 3.06,
+      "entry_date": "2026-12-05",
+      "entry_price": 161.39,
+      "mark_price": 161.39,
       "return_pct": 0.0,
-      "symbol": "AMC"
+      "symbol": "ARM"
+    },
+    {
+      "entry_date": "2026-12-05",
+      "entry_price": 5.075,
+      "mark_price": 5.075,
+      "return_pct": 0.0,
+      "symbol": "MARA"
+    },
+    {
+      "entry_date": "2026-12-05",
+      "entry_price": 57.98,
+      "mark_price": 57.98,
+      "return_pct": 0.0,
+      "symbol": "NFLX"
+    },
+    {
+      "entry_date": "2026-12-05",
+      "entry_price": 138.81,
+      "mark_price": 138.81,
+      "return_pct": 0.0,
+      "symbol": "NVDA"
     },
     {
       "entry_date": "2026-12-03",
       "entry_price": 47.49,
-      "mark_price": 47.49,
-      "return_pct": 0.0,
+      "mark_price": 46.8,
+      "return_pct": -1.45,
       "symbol": "BAC"
     },
     {
       "entry_date": "2026-12-03",
       "entry_price": 97.38,
-      "mark_price": 97.38,
-      "return_pct": 0.0,
+      "mark_price": 91.32,
+      "return_pct": -6.22,
       "symbol": "COIN"
-    },
-    {
-      "entry_date": "2026-12-03",
-      "entry_price": 70.96,
-      "mark_price": 70.96,
-      "return_pct": 0.0,
-      "symbol": "MSTR"
-    },
-    {
-      "entry_date": "2026-12-03",
-      "entry_price": 65.34,
-      "mark_price": 65.34,
-      "return_pct": 0.0,
-      "symbol": "UBER"
-    },
-    {
-      "entry_date": "2026-12-03",
-      "entry_price": 16.86,
-      "mark_price": 16.86,
-      "return_pct": 0.0,
-      "symbol": "UPST"
     },
     {
       "entry_date": "2026-12-02",
       "entry_price": 351.26,
-      "mark_price": 346.85,
-      "return_pct": -1.26,
+      "mark_price": 345.87,
+      "return_pct": -1.53,
       "symbol": "AAPL"
     },
     {
       "entry_date": "2026-12-02",
       "entry_price": 474.04,
-      "mark_price": 467.11,
-      "return_pct": -1.46,
+      "mark_price": 450.0,
+      "return_pct": -5.07,
       "symbol": "MSFT"
     },
     {
       "entry_date": "2026-12-02",
       "entry_price": 2.52,
-      "mark_price": 2.5,
-      "return_pct": -0.79,
+      "mark_price": 2.4,
+      "return_pct": -4.76,
       "symbol": "NIO"
     },
     {
       "entry_date": "2026-12-02",
       "entry_price": 35.5616,
-      "mark_price": 36.07,
-      "return_pct": 1.43,
+      "mark_price": 34.74,
+      "return_pct": -2.31,
       "symbol": "NKE"
     },
     {
       "entry_date": "2026-12-02",
       "entry_price": 229.55,
-      "mark_price": 228.37,
-      "return_pct": -0.51,
+      "mark_price": 229.16,
+      "return_pct": -0.17,
       "symbol": "PGR"
     },
     {
       "entry_date": "2026-12-02",
       "entry_price": 127.97,
-      "mark_price": 126.04,
-      "return_pct": -1.51,
+      "mark_price": 126.76,
+      "return_pct": -0.95,
       "symbol": "WMT"
     },
     {
       "entry_date": "2026-12-01",
       "entry_price": 95.94,
-      "mark_price": 94.85,
-      "return_pct": -1.14,
+      "mark_price": 95.72,
+      "return_pct": -0.23,
       "symbol": "KO"
     },
     {
       "entry_date": "2026-11-28",
       "entry_price": 26.34,
-      "mark_price": 25.43,
-      "return_pct": -3.45,
+      "mark_price": 25.2,
+      "return_pct": -4.33,
       "symbol": "GME"
     }
   ]

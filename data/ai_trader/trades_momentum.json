@@ -1,6 +1,46 @@
 {
   "closed": [
     {
+      "entry_date": "2026-12-04",
+      "entry_price": 344.08,
+      "exit_date": "2026-12-05",
+      "exit_price": 316.5536,
+      "return_pct": -8.0,
+      "symbol": "AVGO"
+    },
+    {
+      "entry_date": "2026-12-02",
+      "entry_price": 25.6196,
+      "exit_date": "2026-12-05",
+      "exit_price": 25.2,
+      "return_pct": -1.64,
+      "symbol": "GME"
+    },
+    {
+      "entry_date": "2026-12-03",
+      "entry_price": 63.06,
+      "exit_date": "2026-12-05",
+      "exit_price": 58.0152,
+      "return_pct": -8.0,
+      "symbol": "INTC"
+    },
+    {
+      "entry_date": "2026-12-03",
+      "entry_price": 59.6,
+      "exit_date": "2026-12-05",
+      "exit_price": 60.25,
+      "return_pct": 1.09,
+      "symbol": "O"
+    },
+    {
+      "entry_date": "2026-12-03",
+      "entry_price": 20.41,
+      "exit_date": "2026-12-05",
+      "exit_price": 18.7772,
+      "return_pct": -8.0,
+      "symbol": "RIOT"
+    },
+    {
       "entry_date": "2026-12-03",
       "entry_price": 34.64,
       "exit_date": "2026-12-04",
@@ -467,101 +507,101 @@
   ],
   "open": [
     {
-      "entry_date": "2026-12-04",
-      "entry_price": 344.08,
-      "mark_price": 344.08,
+      "entry_date": "2026-12-05",
+      "entry_price": 3.29,
+      "mark_price": 3.29,
       "return_pct": 0.0,
-      "symbol": "AVGO"
+      "symbol": "AMC"
+    },
+    {
+      "entry_date": "2026-12-05",
+      "entry_price": 73.18,
+      "mark_price": 73.18,
+      "return_pct": 0.0,
+      "symbol": "CVNA"
+    },
+    {
+      "entry_date": "2026-12-05",
+      "entry_price": 30.99,
+      "mark_price": 30.99,
+      "return_pct": 0.0,
+      "symbol": "IONQ"
+    },
+    {
+      "entry_date": "2026-12-05",
+      "entry_price": 668.06,
+      "mark_price": 668.06,
+      "return_pct": 0.0,
+      "symbol": "MA"
+    },
+    {
+      "entry_date": "2026-12-05",
+      "entry_price": 430.97,
+      "mark_price": 430.97,
+      "return_pct": 0.0,
+      "symbol": "V"
     },
     {
       "entry_date": "2026-12-03",
       "entry_price": 271.62,
-      "mark_price": 271.62,
-      "return_pct": 0.0,
+      "mark_price": 267.31,
+      "return_pct": -1.59,
       "symbol": "CRWD"
     },
     {
       "entry_date": "2026-12-03",
-      "entry_price": 63.06,
-      "mark_price": 63.06,
-      "return_pct": 0.0,
-      "symbol": "INTC"
-    },
-    {
-      "entry_date": "2026-12-03",
       "entry_price": 528.14,
-      "mark_price": 528.14,
-      "return_pct": 0.0,
+      "mark_price": 528.92,
+      "return_pct": 0.15,
       "symbol": "LIN"
     },
     {
       "entry_date": "2026-12-03",
-      "entry_price": 59.6,
-      "mark_price": 59.6,
-      "return_pct": 0.0,
-      "symbol": "O"
-    },
-    {
-      "entry_date": "2026-12-03",
-      "entry_price": 20.41,
-      "mark_price": 20.41,
-      "return_pct": 0.0,
-      "symbol": "RIOT"
-    },
-    {
-      "entry_date": "2026-12-03",
       "entry_price": 205.49,
-      "mark_price": 205.49,
-      "return_pct": 0.0,
+      "mark_price": 206.26,
+      "return_pct": 0.37,
       "symbol": "RTX"
     },
     {
       "entry_date": "2026-12-02",
-      "entry_price": 25.6196,
-      "mark_price": 25.43,
-      "return_pct": -0.74,
-      "symbol": "GME"
-    },
-    {
-      "entry_date": "2026-12-02",
       "entry_price": 232.87,
-      "mark_price": 237.32,
-      "return_pct": 1.91,
+      "mark_price": 232.74,
+      "return_pct": -0.06,
       "symbol": "HON"
     },
     {
       "entry_date": "2026-12-02",
       "entry_price": 183.06,
-      "mark_price": 181.77,
-      "return_pct": -0.7,
+      "mark_price": 177.92,
+      "return_pct": -2.81,
       "symbol": "PLTR"
     },
     {
       "entry_date": "2026-12-01",
       "entry_price": 413.73,
-      "mark_price": 424.76,
-      "return_pct": 2.67,
+      "mark_price": 410.65,
+      "return_pct": -0.74,
       "symbol": "TSLA"
     },
     {
       "entry_date": "2026-11-24",
       "entry_price": 173.96,
-      "mark_price": 182.18,
-      "return_pct": 4.73,
+      "mark_price": 180.46,
+      "return_pct": 3.74,
       "symbol": "ABNB"
     },
     {
       "entry_date": "2026-11-21",
       "entry_price": 46.48,
-      "mark_price": 47.43,
-      "return_pct": 2.04,
+      "mark_price": 48.45,
+      "return_pct": 4.24,
       "symbol": "VZ"
     },
     {
       "entry_date": "2026-11-03",
       "entry_price": 163.56,
-      "mark_price": 175.15,
-      "return_pct": 7.09,
+      "mark_price": 175.88,
+      "return_pct": 7.53,
       "symbol": "PG"
     }
   ]
