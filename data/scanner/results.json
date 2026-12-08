@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T03:47:15.169743+00:00",
+  "generated_at": "2026-12-08T05:37:55.867299+00:00",
   "thresholds": {
     "volume_ratio": 2.0,
     "gap_pct": 4.0,
@@ -735,6 +735,20 @@
       "flagged": false
     },
     {
+      "symbol": "6324.T",
+      "name": "HARMONIC DRIVE SYSTEMS",
+      "currency": "JPY",
+      "price": 4476.0,
+      "change_pct": 5.44,
+      "volume": 1096800,
+      "average_volume": 1688295,
+      "volume_ratio": 0.65,
+      "gap_pct": -3.3,
+      "recent_high": 5218.0,
+      "breakout_pct": -14.22,
+      "flagged": false
+    },
+    {
       "symbol": "SMCI",
       "name": "Super Micro Computer, Inc.",
       "currency": "USD",
@@ -791,6 +805,20 @@
       "flagged": false
     },
     {
+      "symbol": "6481.T",
+      "name": "THK CO LTD",
+      "currency": "JPY",
+      "price": 4803.0,
+      "change_pct": 1.33,
+      "volume": 879600,
+      "average_volume": 1503705,
+      "volume_ratio": 0.58,
+      "gap_pct": -3.84,
+      "recent_high": 5685.0,
+      "breakout_pct": -15.51,
+      "flagged": false
+    },
+    {
       "symbol": "UNH",
       "name": "UnitedHealth Group Incorporated",
       "currency": "USD",
@@ -816,34 +844,6 @@
       "gap_pct": -0.07,
       "recent_high": 238.45,
       "breakout_pct": -3.44,
-      "flagged": false
-    },
-    {
-      "symbol": "6481.T",
-      "name": "THK CO LTD",
-      "currency": "JPY",
-      "price": 4769.0,
-      "change_pct": 0.61,
-      "volume": 620400,
-      "average_volume": 1503705,
-      "volume_ratio": 0.41,
-      "gap_pct": -3.84,
-      "recent_high": 5685.0,
-      "breakout_pct": -16.11,
-      "flagged": false
-    },
-    {
-      "symbol": "6324.T",
-      "name": "HARMONIC DRIVE SYSTEMS",
-      "currency": "JPY",
-      "price": 4414.0,
-      "change_pct": 3.98,
-      "volume": 592900,
-      "average_volume": 1688295,
-      "volume_ratio": 0.35,
-      "gap_pct": -3.3,
-      "recent_high": 5218.0,
-      "breakout_pct": -15.41,
       "flagged": false
     }
   ],
