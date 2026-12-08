@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T05:37:55.867299+00:00",
+  "generated_at": "2026-12-08T06:33:02.426694+00:00",
   "thresholds": {
     "volume_ratio": 2.0,
     "gap_pct": 4.0,
@@ -623,6 +623,20 @@
       "flagged": false
     },
     {
+      "symbol": "6324.T",
+      "name": "HARMONIC DRIVE SYSTEMS",
+      "currency": "JPY",
+      "price": 4539.0,
+      "change_pct": 6.93,
+      "volume": 1267400,
+      "average_volume": 1688295,
+      "volume_ratio": 0.75,
+      "gap_pct": -3.3,
+      "recent_high": 5218.0,
+      "breakout_pct": -13.01,
+      "flagged": false
+    },
+    {
       "symbol": "AVGO",
       "name": "Broadcom Inc.",
       "currency": "USD",
@@ -693,6 +707,20 @@
       "flagged": false
     },
     {
+      "symbol": "6481.T",
+      "name": "THK CO LTD",
+      "currency": "JPY",
+      "price": 4844.0,
+      "change_pct": 2.19,
+      "volume": 1018800,
+      "average_volume": 1503705,
+      "volume_ratio": 0.68,
+      "gap_pct": -3.84,
+      "recent_high": 5685.0,
+      "breakout_pct": -14.79,
+      "flagged": false
+    },
+    {
       "symbol": "PLTR",
       "name": "Palantir Technologies Inc.",
       "currency": "USD",
@@ -732,20 +760,6 @@
       "gap_pct": 1.8,
       "recent_high": 304.97,
       "breakout_pct": -5.65,
-      "flagged": false
-    },
-    {
-      "symbol": "6324.T",
-      "name": "HARMONIC DRIVE SYSTEMS",
-      "currency": "JPY",
-      "price": 4476.0,
-      "change_pct": 5.44,
-      "volume": 1096800,
-      "average_volume": 1688295,
-      "volume_ratio": 0.65,
-      "gap_pct": -3.3,
-      "recent_high": 5218.0,
-      "breakout_pct": -14.22,
       "flagged": false
     },
     {
@@ -802,20 +816,6 @@
       "gap_pct": 0.94,
       "recent_high": 436.38,
       "breakout_pct": -0.65,
-      "flagged": false
-    },
-    {
-      "symbol": "6481.T",
-      "name": "THK CO LTD",
-      "currency": "JPY",
-      "price": 4803.0,
-      "change_pct": 1.33,
-      "volume": 879600,
-      "average_volume": 1503705,
-      "volume_ratio": 0.58,
-      "gap_pct": -3.84,
-      "recent_high": 5685.0,
-      "breakout_pct": -15.51,
       "flagged": false
     },
     {
