@@ -2,12 +2,6 @@
   {
     "asset": "AAPL",
     "horizon": "1m",
-    "id": "63f033c3-be08-4bbf-9178-d960d1c2f9d3",
-    "target_at": "2026-12-06T00:00:00+00:00"
-  },
-  {
-    "asset": "AAPL",
-    "horizon": "1m",
     "id": "9b17561a-690d-470b-9c32-3927c91f2999",
     "target_at": "2026-12-11T00:00:00+00:00"
   },
@@ -18,28 +12,10 @@
     "target_at": "2026-12-11T00:00:00+00:00"
   },
   {
-    "asset": "AMD",
-    "horizon": "1m",
-    "id": "b9c222cc-a502-418f-9d3a-6974de46da3d",
-    "target_at": "2026-12-06T00:00:00+00:00"
-  },
-  {
     "asset": "MU",
     "horizon": "1m",
     "id": "7d45878f-c618-4a67-8da9-d1d8fd373805",
     "target_at": "2026-12-11T00:00:00+00:00"
-  },
-  {
-    "asset": "MU",
-    "horizon": "1m",
-    "id": "acb63456-5a90-4f69-aba3-55c58442cc32",
-    "target_at": "2026-12-06T00:00:00+00:00"
-  },
-  {
-    "asset": "NVDA",
-    "horizon": "1m",
-    "id": "1f696f31-c8fe-441c-8c20-ee1b166b18ea",
-    "target_at": "2026-12-06T00:00:00+00:00"
   },
   {
     "asset": "NVDA",
