@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T04:18:28.258833+00:00",
+  "generated_at": "2026-12-09T06:09:13.058149+00:00",
   "thresholds": {
     "volume_ratio": 2.0,
     "gap_pct": 4.0,
@@ -147,6 +147,20 @@
       "flagged": false
     },
     {
+      "symbol": "6324.T",
+      "name": "HARMONIC DRIVE SYSTEMS",
+      "currency": "JPY",
+      "price": 4576.0,
+      "change_pct": 1.08,
+      "volume": 1848200,
+      "average_volume": 1694510,
+      "volume_ratio": 1.09,
+      "gap_pct": -3.09,
+      "recent_high": 5218.0,
+      "breakout_pct": -12.3,
+      "flagged": false
+    },
+    {
       "symbol": "IONQ",
       "name": "IonQ, Inc.",
       "currency": "USD",
@@ -242,20 +256,6 @@
       "gap_pct": 0.0,
       "recent_high": 1.53,
       "breakout_pct": -26.14,
-      "flagged": false
-    },
-    {
-      "symbol": "6324.T",
-      "name": "HARMONIC DRIVE SYSTEMS",
-      "currency": "JPY",
-      "price": 4573.0,
-      "change_pct": 1.02,
-      "volume": 1537500,
-      "average_volume": 1694510,
-      "volume_ratio": 0.91,
-      "gap_pct": -3.09,
-      "recent_high": 5218.0,
-      "breakout_pct": -12.36,
       "flagged": false
     },
     {
@@ -836,14 +836,14 @@
       "symbol": "6481.T",
       "name": "THK CO LTD",
       "currency": "JPY",
-      "price": 4808.0,
-      "change_pct": -0.48,
-      "volume": 338500,
+      "price": 4815.0,
+      "change_pct": -0.33,
+      "volume": 495900,
       "average_volume": 1513065,
-      "volume_ratio": 0.22,
+      "volume_ratio": 0.33,
       "gap_pct": -1.88,
       "recent_high": 5685.0,
-      "breakout_pct": -15.43,
+      "breakout_pct": -15.3,
       "flagged": false
     }
   ],
