@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T02:29:48.093436+00:00",
+  "generated_at": "2026-12-09T04:18:28.258833+00:00",
   "thresholds": {
     "volume_ratio": 2.0,
     "gap_pct": 4.0,
@@ -242,6 +242,20 @@
       "gap_pct": 0.0,
       "recent_high": 1.53,
       "breakout_pct": -26.14,
+      "flagged": false
+    },
+    {
+      "symbol": "6324.T",
+      "name": "HARMONIC DRIVE SYSTEMS",
+      "currency": "JPY",
+      "price": 4573.0,
+      "change_pct": 1.02,
+      "volume": 1537500,
+      "average_volume": 1694510,
+      "volume_ratio": 0.91,
+      "gap_pct": -3.09,
+      "recent_high": 5218.0,
+      "breakout_pct": -12.36,
       "flagged": false
     },
     {
@@ -539,20 +553,6 @@
       "flagged": false
     },
     {
-      "symbol": "6324.T",
-      "name": "HARMONIC DRIVE SYSTEMS",
-      "currency": "JPY",
-      "price": 4601.0,
-      "change_pct": 1.63,
-      "volume": 1241400,
-      "average_volume": 1694510,
-      "volume_ratio": 0.73,
-      "gap_pct": -3.09,
-      "recent_high": 5218.0,
-      "breakout_pct": -11.82,
-      "flagged": false
-    },
-    {
       "symbol": "PG",
       "name": "Procter & Gamble Company (The)",
       "currency": "USD",
@@ -836,14 +836,14 @@
       "symbol": "6481.T",
       "name": "THK CO LTD",
       "currency": "JPY",
-      "price": 4844.0,
-      "change_pct": 0.27,
-      "volume": 256400,
+      "price": 4808.0,
+      "change_pct": -0.48,
+      "volume": 338500,
       "average_volume": 1513065,
-      "volume_ratio": 0.17,
+      "volume_ratio": 0.22,
       "gap_pct": -1.88,
       "recent_high": 5685.0,
-      "breakout_pct": -14.79,
+      "breakout_pct": -15.43,
       "flagged": false
     }
   ],
