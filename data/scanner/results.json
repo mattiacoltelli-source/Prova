@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T05:14:42.471277+00:00",
+  "generated_at": "2026-12-10T06:46:34.115633+00:00",
   "thresholds": {
     "volume_ratio": 2.0,
     "gap_pct": 4.0,
@@ -245,6 +245,20 @@
       "flagged": false
     },
     {
+      "symbol": "6324.T",
+      "name": "HARMONIC DRIVE SYSTEMS",
+      "currency": "JPY",
+      "price": 4823.0,
+      "change_pct": 4.3,
+      "volume": 1974500,
+      "average_volume": 1730205,
+      "volume_ratio": 1.14,
+      "gap_pct": 3.81,
+      "recent_high": 5218.0,
+      "breakout_pct": -7.57,
+      "flagged": false
+    },
+    {
       "symbol": "CVNA",
       "name": "Carvana Co.",
       "currency": "USD",
@@ -483,6 +497,20 @@
       "flagged": false
     },
     {
+      "symbol": "6481.T",
+      "name": "THK CO LTD",
+      "currency": "JPY",
+      "price": 4920.0,
+      "change_pct": 1.57,
+      "volume": 1196800,
+      "average_volume": 1478035,
+      "volume_ratio": 0.81,
+      "gap_pct": 2.89,
+      "recent_high": 5685.0,
+      "breakout_pct": -13.46,
+      "flagged": false
+    },
+    {
       "symbol": "RIOT",
       "name": "Riot Platforms, Inc.",
       "currency": "USD",
@@ -651,20 +679,6 @@
       "flagged": false
     },
     {
-      "symbol": "6324.T",
-      "name": "HARMONIC DRIVE SYSTEMS",
-      "currency": "JPY",
-      "price": 4768.0,
-      "change_pct": 3.12,
-      "volume": 1247300,
-      "average_volume": 1730205,
-      "volume_ratio": 0.72,
-      "gap_pct": 3.81,
-      "recent_high": 5218.0,
-      "breakout_pct": -8.62,
-      "flagged": false
-    },
-    {
       "symbol": "INTC",
       "name": "Intel Corporation",
       "currency": "USD",
@@ -830,20 +844,6 @@
       "gap_pct": -0.74,
       "recent_high": 594.0,
       "breakout_pct": -26.29,
-      "flagged": false
-    },
-    {
-      "symbol": "6481.T",
-      "name": "THK CO LTD",
-      "currency": "JPY",
-      "price": 4908.0,
-      "change_pct": 1.32,
-      "volume": 663600,
-      "average_volume": 1478035,
-      "volume_ratio": 0.45,
-      "gap_pct": 2.89,
-      "recent_high": 5685.0,
-      "breakout_pct": -13.67,
       "flagged": false
     }
   ],
