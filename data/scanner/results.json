@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:35:23.740925+00:00",
+  "generated_at": "2026-12-10T09:57:41.683124+00:00",
   "thresholds": {
     "volume_ratio": 2.0,
     "gap_pct": 4.0,
@@ -318,14 +318,14 @@
       "symbol": "SOL-USD",
       "name": "Solana USD",
       "currency": "USD",
-      "price": 60.05,
-      "change_pct": -0.74,
-      "volume": 3732502528,
+      "price": 59.61,
+      "change_pct": -0.9,
+      "volume": 3766000128,
       "average_volume": 3698177640,
-      "volume_ratio": 1.01,
+      "volume_ratio": 1.02,
       "gap_pct": -0.0,
       "recent_high": 78.289,
-      "breakout_pct": -23.3,
+      "breakout_pct": -23.86,
       "flagged": false
     },
     {
@@ -399,31 +399,31 @@
       "flagged": false
     },
     {
-      "symbol": "ETH-USD",
-      "name": "Ethereum USD",
-      "currency": "USD",
-      "price": 1470.94,
-      "change_pct": 1.9,
-      "volume": 13936300032,
-      "average_volume": 15399077800,
-      "volume_ratio": 0.91,
-      "gap_pct": 0.01,
-      "recent_high": 1842.192,
-      "breakout_pct": -20.15,
-      "flagged": false
-    },
-    {
       "symbol": "BTC-USD",
       "name": "Bitcoin USD",
       "currency": "USD",
-      "price": 48184.57,
-      "change_pct": -0.66,
-      "volume": 41104322560,
+      "price": 47703.68,
+      "change_pct": -0.92,
+      "volume": 41679577088,
       "average_volume": 45436088133,
-      "volume_ratio": 0.9,
+      "volume_ratio": 0.92,
       "gap_pct": 0.01,
       "recent_high": 64478.3633,
-      "breakout_pct": -25.27,
+      "breakout_pct": -26.02,
+      "flagged": false
+    },
+    {
+      "symbol": "ETH-USD",
+      "name": "Ethereum USD",
+      "currency": "USD",
+      "price": 1459.79,
+      "change_pct": 1.69,
+      "volume": 13908141056,
+      "average_volume": 15399077800,
+      "volume_ratio": 0.9,
+      "gap_pct": 0.01,
+      "recent_high": 1842.192,
+      "breakout_pct": -20.76,
       "flagged": false
     },
     {
