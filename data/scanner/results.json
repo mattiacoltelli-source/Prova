@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T08:41:34.216998+00:00",
+  "generated_at": "2026-12-12T10:18:21.589041+00:00",
   "thresholds": {
     "volume_ratio": 2.0,
     "gap_pct": 4.0,
@@ -651,20 +651,6 @@
       "flagged": false
     },
     {
-      "symbol": "SOL-USD",
-      "name": "Solana USD",
-      "currency": "USD",
-      "price": 57.7,
-      "change_pct": 1.64,
-      "volume": 2956110080,
-      "average_volume": 3600155535,
-      "volume_ratio": 0.82,
-      "gap_pct": -0.0,
-      "recent_high": 78.289,
-      "breakout_pct": -26.3,
-      "flagged": false
-    },
-    {
       "symbol": "WMT",
       "name": "Walmart Inc.",
       "currency": "USD",
@@ -676,6 +662,20 @@
       "gap_pct": 0.15,
       "recent_high": 133.19,
       "breakout_pct": -6.77,
+      "flagged": false
+    },
+    {
+      "symbol": "SOL-USD",
+      "name": "Solana USD",
+      "currency": "USD",
+      "price": 57.89,
+      "change_pct": 0.99,
+      "volume": 2911688960,
+      "average_volume": 3600155535,
+      "volume_ratio": 0.81,
+      "gap_pct": -0.0,
+      "recent_high": 78.289,
+      "breakout_pct": -26.06,
       "flagged": false
     },
     {
@@ -864,28 +864,28 @@
       "symbol": "BTC-USD",
       "name": "Bitcoin USD",
       "currency": "USD",
-      "price": 47448.78,
-      "change_pct": 2.09,
-      "volume": 23196172288,
+      "price": 47615.04,
+      "change_pct": 1.73,
+      "volume": 22809004032,
       "average_volume": 42302812004,
-      "volume_ratio": 0.55,
+      "volume_ratio": 0.54,
       "gap_pct": 0.01,
       "recent_high": 64478.3633,
-      "breakout_pct": -26.41,
+      "breakout_pct": -26.15,
       "flagged": false
     },
     {
       "symbol": "ETH-USD",
       "name": "Ethereum USD",
       "currency": "USD",
-      "price": 1459.0,
-      "change_pct": 1.49,
-      "volume": 7077545472,
+      "price": 1460.38,
+      "change_pct": 0.04,
+      "volume": 7007379968,
       "average_volume": 14264897514,
-      "volume_ratio": 0.5,
+      "volume_ratio": 0.49,
       "gap_pct": 0.01,
       "recent_high": 1842.192,
-      "breakout_pct": -20.8,
+      "breakout_pct": -20.73,
       "flagged": false
     }
   ],
