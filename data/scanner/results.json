@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:13:44.499729+00:00",
+  "generated_at": "2026-12-12T08:41:34.216998+00:00",
   "thresholds": {
     "volume_ratio": 2.0,
     "gap_pct": 4.0,
@@ -637,20 +637,6 @@
       "flagged": false
     },
     {
-      "symbol": "SOL-USD",
-      "name": "Solana USD",
-      "currency": "USD",
-      "price": 58.06,
-      "change_pct": 2.56,
-      "volume": 2993625856,
-      "average_volume": 3600155535,
-      "volume_ratio": 0.83,
-      "gap_pct": -0.0,
-      "recent_high": 78.289,
-      "breakout_pct": -25.84,
-      "flagged": false
-    },
-    {
       "symbol": "SMCI",
       "name": "Super Micro Computer, Inc.",
       "currency": "USD",
@@ -662,6 +648,20 @@
       "gap_pct": -0.22,
       "recent_high": 29.0,
       "breakout_pct": -25.59,
+      "flagged": false
+    },
+    {
+      "symbol": "SOL-USD",
+      "name": "Solana USD",
+      "currency": "USD",
+      "price": 57.7,
+      "change_pct": 1.64,
+      "volume": 2956110080,
+      "average_volume": 3600155535,
+      "volume_ratio": 0.82,
+      "gap_pct": -0.0,
+      "recent_high": 78.289,
+      "breakout_pct": -26.3,
       "flagged": false
     },
     {
@@ -864,28 +864,28 @@
       "symbol": "BTC-USD",
       "name": "Bitcoin USD",
       "currency": "USD",
-      "price": 47618.94,
-      "change_pct": 2.94,
-      "volume": 24233089024,
+      "price": 47448.78,
+      "change_pct": 2.09,
+      "volume": 23196172288,
       "average_volume": 42302812004,
-      "volume_ratio": 0.57,
+      "volume_ratio": 0.55,
       "gap_pct": 0.01,
       "recent_high": 64478.3633,
-      "breakout_pct": -26.15,
+      "breakout_pct": -26.41,
       "flagged": false
     },
     {
       "symbol": "ETH-USD",
       "name": "Ethereum USD",
       "currency": "USD",
-      "price": 1463.2,
-      "change_pct": 2.14,
-      "volume": 7357918720,
+      "price": 1459.0,
+      "change_pct": 1.49,
+      "volume": 7077545472,
       "average_volume": 14264897514,
-      "volume_ratio": 0.52,
+      "volume_ratio": 0.5,
       "gap_pct": 0.01,
       "recent_high": 1842.192,
-      "breakout_pct": -20.57,
+      "breakout_pct": -20.8,
       "flagged": false
     }
   ],
