@@ -1,6 +1,16 @@
 {
   "closed": [
     {
+      "entry_date": "2026-11-05",
+      "entry_price": 89.74,
+      "exit_date": "2026-12-14",
+      "exit_price": 80.55,
+      "pl_pct": -10.24,
+      "pl_usd": -8.35,
+      "qty": 0.908959,
+      "symbol": "NEE"
+    },
+    {
       "entry_date": "2026-11-23",
       "entry_price": 27.05,
       "exit_date": "2026-12-10",
@@ -505,126 +515,117 @@
     {
       "entry_date": "2026-12-11",
       "entry_price": 189.53,
-      "mark_price": 189.61,
-      "pl_pct": 0.04,
-      "pl_usd": 1.12,
+      "mark_price": 182.68,
+      "pl_pct": -3.61,
+      "pl_usd": -95.9,
       "qty": 14.0,
       "symbol": "ABNB"
     },
     {
       "entry_date": "2026-11-24",
       "entry_price": 252.21,
-      "mark_price": 252.39,
-      "pl_pct": 0.07,
-      "pl_usd": 1.81,
+      "mark_price": 254.52,
+      "pl_pct": 0.92,
+      "pl_usd": 23.11,
       "qty": 10.0,
       "symbol": "AMZN"
     },
     {
       "entry_date": "2026-11-23",
       "entry_price": 229.66,
-      "mark_price": 223.23,
-      "pl_pct": -2.8,
-      "pl_usd": -70.76,
+      "mark_price": 219.4,
+      "pl_pct": -4.47,
+      "pl_usd": -112.89,
       "qty": 11.0,
       "symbol": "PGR"
     },
     {
       "entry_date": "2026-11-23",
       "entry_price": 46.12,
-      "mark_price": 47.93,
-      "pl_pct": 3.91,
-      "pl_usd": 97.51,
+      "mark_price": 47.96,
+      "pl_pct": 3.98,
+      "pl_usd": 99.13,
       "qty": 54.0,
       "symbol": "VZ"
     },
     {
       "entry_date": "2026-11-19",
       "entry_price": 223.32,
-      "mark_price": 227.76,
-      "pl_pct": 1.99,
-      "pl_usd": 48.85,
+      "mark_price": 220.35,
+      "pl_pct": -1.33,
+      "pl_usd": -32.61,
       "qty": 11.0,
       "symbol": "HON"
     },
     {
       "entry_date": "2026-11-18",
       "entry_price": 40.31,
-      "mark_price": 40.67,
-      "pl_pct": 0.9,
-      "pl_usd": 22.02,
+      "mark_price": 39.48,
+      "pl_pct": -2.04,
+      "pl_usd": -50.26,
       "qty": 61.0,
       "symbol": "NVO"
     },
     {
       "entry_date": "2026-11-10",
       "entry_price": 1402.14,
-      "mark_price": 1374.86,
-      "pl_pct": -1.95,
-      "pl_usd": -48.64,
+      "mark_price": 1351.8,
+      "pl_pct": -3.59,
+      "pl_usd": -89.76,
       "qty": 1.78,
       "symbol": "LLY"
     },
     {
       "entry_date": "2026-11-05",
       "entry_price": 3.77,
-      "mark_price": 3.68,
-      "pl_pct": -2.33,
-      "pl_usd": -58.12,
+      "mark_price": 3.77,
+      "pl_pct": -0.05,
+      "pl_usd": -1.21,
       "qty": 661.0,
       "symbol": "AMC"
     },
     {
       "entry_date": "2026-11-05",
       "entry_price": 96.08,
-      "mark_price": 94.18,
-      "pl_pct": -1.98,
-      "pl_usd": -49.44,
+      "mark_price": 93.36,
+      "pl_pct": -2.83,
+      "pl_usd": -70.77,
       "qty": 26.02,
       "symbol": "KO"
     },
     {
       "entry_date": "2026-11-05",
       "entry_price": 531.6,
-      "mark_price": 504.56,
-      "pl_pct": -5.09,
-      "pl_usd": -127.16,
+      "mark_price": 495.01,
+      "pl_pct": -6.88,
+      "pl_usd": -172.05,
       "qty": 4.7,
       "symbol": "LIN"
     },
     {
       "entry_date": "2026-11-05",
-      "entry_price": 89.74,
-      "mark_price": 80.04,
-      "pl_pct": -10.81,
-      "pl_usd": -8.82,
-      "qty": 0.91,
-      "symbol": "NEE"
-    },
-    {
-      "entry_date": "2026-11-05",
       "entry_price": 59.79,
-      "mark_price": 58.79,
-      "pl_pct": -1.67,
-      "pl_usd": -41.81,
+      "mark_price": 59.17,
+      "pl_pct": -1.04,
+      "pl_usd": -25.92,
       "qty": 41.81,
       "symbol": "O"
     },
     {
       "entry_date": "2026-11-05",
       "entry_price": 169.17,
-      "mark_price": 173.06,
-      "pl_pct": 2.3,
-      "pl_usd": 57.49,
+      "mark_price": 172.34,
+      "pl_pct": 1.87,
+      "pl_usd": 46.85,
       "qty": 14.78,
       "symbol": "PG"
     },
     {
       "entry_date": "2026-11-05",
       "entry_price": 130.99,
-      "mark_price": 124.17,
-      "pl_pct": -5.21,
-      "pl_usd": -130.17,
+      "mark_price": 121.59,
+      "pl_pct": -7.18,
+      "pl_usd": -179.41,
       "qty": 19.09,
       "symbol": "WMT"
     }
