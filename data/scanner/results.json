@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T11:40:46.768075+00:00",
+  "generated_at": "2026-12-15T13:16:06.341306+00:00",
   "thresholds": {
     "volume_ratio": 2.0,
     "gap_pct": 4.0,
@@ -511,6 +511,20 @@
       "flagged": false
     },
     {
+      "symbol": "BTC-USD",
+      "name": "Bitcoin USD",
+      "currency": "USD",
+      "price": 45735.57,
+      "change_pct": -2.4,
+      "volume": 33049022464,
+      "average_volume": 39862074592,
+      "volume_ratio": 0.83,
+      "gap_pct": 0.0,
+      "recent_high": 62104.9023,
+      "breakout_pct": -26.36,
+      "flagged": false
+    },
+    {
       "symbol": "WMT",
       "name": "Walmart Inc.",
       "currency": "USD",
@@ -581,20 +595,6 @@
       "flagged": false
     },
     {
-      "symbol": "BTC-USD",
-      "name": "Bitcoin USD",
-      "currency": "USD",
-      "price": 45351.21,
-      "change_pct": -3.22,
-      "volume": 32478470144,
-      "average_volume": 39862074592,
-      "volume_ratio": 0.81,
-      "gap_pct": 0.0,
-      "recent_high": 62104.9023,
-      "breakout_pct": -26.98,
-      "flagged": false
-    },
-    {
       "symbol": "CAT",
       "name": "Caterpillar, Inc.",
       "currency": "USD",
@@ -623,31 +623,31 @@
       "flagged": false
     },
     {
-      "symbol": "ETH-USD",
-      "name": "Ethereum USD",
-      "currency": "USD",
-      "price": 1386.39,
-      "change_pct": -4.52,
-      "volume": 10607439872,
-      "average_volume": 13523229453,
-      "volume_ratio": 0.78,
-      "gap_pct": -0.01,
-      "recent_high": 1750.4845,
-      "breakout_pct": -20.8,
-      "flagged": false
-    },
-    {
       "symbol": "SOL-USD",
       "name": "Solana USD",
       "currency": "USD",
-      "price": 55.85,
-      "change_pct": -2.29,
-      "volume": 2673457920,
+      "price": 56.27,
+      "change_pct": -2.21,
+      "volume": 2723807232,
       "average_volume": 3443265824,
-      "volume_ratio": 0.78,
+      "volume_ratio": 0.79,
       "gap_pct": 0.0,
       "recent_high": 73.9334,
-      "breakout_pct": -24.46,
+      "breakout_pct": -23.89,
+      "flagged": false
+    },
+    {
+      "symbol": "ETH-USD",
+      "name": "Ethereum USD",
+      "currency": "USD",
+      "price": 1400.9,
+      "change_pct": -3.49,
+      "volume": 10356293632,
+      "average_volume": 13523229453,
+      "volume_ratio": 0.77,
+      "gap_pct": -0.01,
+      "recent_high": 1750.4845,
+      "breakout_pct": -19.97,
       "flagged": false
     },
     {
