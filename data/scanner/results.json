@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:59:18.888831+00:00",
+  "generated_at": "2026-12-16T09:37:29.517617+00:00",
   "thresholds": {
     "volume_ratio": 2.0,
     "gap_pct": 4.0,
@@ -637,6 +637,20 @@
       "flagged": false
     },
     {
+      "symbol": "BTC-USD",
+      "name": "Bitcoin USD",
+      "currency": "USD",
+      "price": 43854.9,
+      "change_pct": -2.3,
+      "volume": 30960293888,
+      "average_volume": 39626230515,
+      "volume_ratio": 0.78,
+      "gap_pct": 0.01,
+      "recent_high": 62104.9023,
+      "breakout_pct": -29.39,
+      "flagged": false
+    },
+    {
       "symbol": "KO",
       "name": "Coca-Cola Company (The)",
       "currency": "USD",
@@ -693,20 +707,6 @@
       "flagged": false
     },
     {
-      "symbol": "BTC-USD",
-      "name": "Bitcoin USD",
-      "currency": "USD",
-      "price": 44228.37,
-      "change_pct": -0.69,
-      "volume": 30356307968,
-      "average_volume": 39626230515,
-      "volume_ratio": 0.77,
-      "gap_pct": 0.01,
-      "recent_high": 62104.9023,
-      "breakout_pct": -28.78,
-      "flagged": false
-    },
-    {
       "symbol": "IONQ",
       "name": "IonQ, Inc.",
       "currency": "USD",
@@ -721,6 +721,20 @@
       "flagged": false
     },
     {
+      "symbol": "ETH-USD",
+      "name": "Ethereum USD",
+      "currency": "USD",
+      "price": 1366.38,
+      "change_pct": -0.48,
+      "volume": 9748335616,
+      "average_volume": 13373358405,
+      "volume_ratio": 0.73,
+      "gap_pct": 0.0,
+      "recent_high": 1750.4845,
+      "breakout_pct": -21.94,
+      "flagged": false
+    },
+    {
       "symbol": "MARA",
       "name": "MARA Holdings, Inc.",
       "currency": "USD",
@@ -732,20 +746,6 @@
       "gap_pct": -0.8,
       "recent_high": 6.97,
       "breakout_pct": -38.16,
-      "flagged": false
-    },
-    {
-      "symbol": "ETH-USD",
-      "name": "Ethereum USD",
-      "currency": "USD",
-      "price": 1377.9,
-      "change_pct": 0.78,
-      "volume": 9557760000,
-      "average_volume": 13373358405,
-      "volume_ratio": 0.71,
-      "gap_pct": 0.0,
-      "recent_high": 1750.4845,
-      "breakout_pct": -21.28,
       "flagged": false
     },
     {
@@ -780,14 +780,14 @@
       "symbol": "SOL-USD",
       "name": "Solana USD",
       "currency": "USD",
-      "price": 55.47,
-      "change_pct": 0.11,
-      "volume": 2334917632,
+      "price": 55.22,
+      "change_pct": -0.52,
+      "volume": 2362037248,
       "average_volume": 3417406574,
-      "volume_ratio": 0.68,
+      "volume_ratio": 0.69,
       "gap_pct": 0.0,
       "recent_high": 73.9334,
-      "breakout_pct": -24.97,
+      "breakout_pct": -25.31,
       "flagged": false
     },
     {
