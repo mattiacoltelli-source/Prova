@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:20:27.044760+00:00",
+  "generated_at": "2026-12-16T23:24:14.127687+00:00",
   "thresholds": {
     "volume_ratio": 2.0,
     "gap_pct": 4.0,
@@ -766,28 +766,28 @@
       "symbol": "BTC-USD",
       "name": "Bitcoin USD",
       "currency": "USD",
-      "price": 43932.4,
-      "change_pct": -2.4,
-      "volume": 32268001280,
+      "price": 44085.11,
+      "change_pct": -0.34,
+      "volume": 31953393664,
       "average_volume": 39626230515,
       "volume_ratio": 0.81,
       "gap_pct": 0.01,
       "recent_high": 62104.9023,
-      "breakout_pct": -29.26,
+      "breakout_pct": -29.02,
       "flagged": false
     },
     {
       "symbol": "ETH-USD",
       "name": "Ethereum USD",
       "currency": "USD",
-      "price": 1348.24,
-      "change_pct": -3.77,
-      "volume": 10420973568,
+      "price": 1358.08,
+      "change_pct": -1.52,
+      "volume": 10411241472,
       "average_volume": 13373358405,
       "volume_ratio": 0.78,
       "gap_pct": 0.0,
       "recent_high": 1750.4845,
-      "breakout_pct": -22.98,
+      "breakout_pct": -22.42,
       "flagged": false
     },
     {
@@ -819,20 +819,6 @@
       "flagged": false
     },
     {
-      "symbol": "SOL-USD",
-      "name": "Solana USD",
-      "currency": "USD",
-      "price": 54.15,
-      "change_pct": -2.71,
-      "volume": 2213452032,
-      "average_volume": 3417406574,
-      "volume_ratio": 0.65,
-      "gap_pct": 0.0,
-      "recent_high": 73.9334,
-      "breakout_pct": -26.76,
-      "flagged": false
-    },
-    {
       "symbol": "CRWD",
       "name": "CrowdStrike Holdings, Inc.",
       "currency": "USD",
@@ -844,6 +830,20 @@
       "gap_pct": 2.26,
       "recent_high": 278.37,
       "breakout_pct": -15.53,
+      "flagged": false
+    },
+    {
+      "symbol": "SOL-USD",
+      "name": "Solana USD",
+      "currency": "USD",
+      "price": 54.36,
+      "change_pct": -0.82,
+      "volume": 2180006912,
+      "average_volume": 3417406574,
+      "volume_ratio": 0.64,
+      "gap_pct": 0.0,
+      "recent_high": 73.9334,
+      "breakout_pct": -26.47,
       "flagged": false
     },
     {
