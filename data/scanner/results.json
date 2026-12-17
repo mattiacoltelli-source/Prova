@@ -1,25 +1,11 @@
 {
-  "generated_at": "2026-12-16T23:24:14.127687+00:00",
+  "generated_at": "2026-12-17T01:03:17.138143+00:00",
   "thresholds": {
     "volume_ratio": 2.0,
     "gap_pct": 4.0,
     "breakout_pct": 0.0
   },
   "results": [
-    {
-      "symbol": "6324.T",
-      "name": "HARMONIC DRIVE SYSTEMS",
-      "currency": "JPY",
-      "price": 5413.0,
-      "change_pct": 14.85,
-      "volume": 3790700,
-      "average_volume": 1712515,
-      "volume_ratio": 2.21,
-      "gap_pct": 1.21,
-      "recent_high": 4869.0,
-      "breakout_pct": 11.17,
-      "flagged": true
-    },
     {
       "symbol": "ARM",
       "name": "Arm Holdings plc",
@@ -116,6 +102,20 @@
       "gap_pct": 6.95,
       "recent_high": 555.01,
       "breakout_pct": -18.12,
+      "flagged": true
+    },
+    {
+      "symbol": "6324.T",
+      "name": "HARMONIC DRIVE SYSTEMS",
+      "currency": "JPY",
+      "price": 5431.0,
+      "change_pct": 0.33,
+      "volume": 1417600,
+      "average_volume": 1827640,
+      "volume_ratio": 0.78,
+      "gap_pct": 2.7,
+      "recent_high": 5413.0,
+      "breakout_pct": 0.33,
       "flagged": true
     },
     {
@@ -441,20 +441,6 @@
       "flagged": false
     },
     {
-      "symbol": "6481.T",
-      "name": "THK CO LTD",
-      "currency": "JPY",
-      "price": 4949.0,
-      "change_pct": 2.65,
-      "volume": 1434800,
-      "average_volume": 1298125,
-      "volume_ratio": 1.11,
-      "gap_pct": -1.89,
-      "recent_high": 5048.0,
-      "breakout_pct": -1.96,
-      "flagged": false
-    },
-    {
       "symbol": "AVGO",
       "name": "Broadcom Inc.",
       "currency": "USD",
@@ -763,34 +749,6 @@
       "flagged": false
     },
     {
-      "symbol": "BTC-USD",
-      "name": "Bitcoin USD",
-      "currency": "USD",
-      "price": 44085.11,
-      "change_pct": -0.34,
-      "volume": 31953393664,
-      "average_volume": 39626230515,
-      "volume_ratio": 0.81,
-      "gap_pct": 0.01,
-      "recent_high": 62104.9023,
-      "breakout_pct": -29.02,
-      "flagged": false
-    },
-    {
-      "symbol": "ETH-USD",
-      "name": "Ethereum USD",
-      "currency": "USD",
-      "price": 1358.08,
-      "change_pct": -1.52,
-      "volume": 10411241472,
-      "average_volume": 13373358405,
-      "volume_ratio": 0.78,
-      "gap_pct": 0.0,
-      "recent_high": 1750.4845,
-      "breakout_pct": -22.42,
-      "flagged": false
-    },
-    {
       "symbol": "TSLA",
       "name": "Tesla, Inc.",
       "currency": "USD",
@@ -830,20 +788,6 @@
       "gap_pct": 2.26,
       "recent_high": 278.37,
       "breakout_pct": -15.53,
-      "flagged": false
-    },
-    {
-      "symbol": "SOL-USD",
-      "name": "Solana USD",
-      "currency": "USD",
-      "price": 54.36,
-      "change_pct": -0.82,
-      "volume": 2180006912,
-      "average_volume": 3417406574,
-      "volume_ratio": 0.64,
-      "gap_pct": 0.0,
-      "recent_high": 73.9334,
-      "breakout_pct": -26.47,
       "flagged": false
     },
     {
@@ -887,7 +831,34 @@
       "recent_high": 2.92,
       "breakout_pct": -13.7,
       "flagged": false
+    },
+    {
+      "symbol": "6481.T",
+      "name": "THK CO LTD",
+      "currency": "JPY",
+      "price": 5034.0,
+      "change_pct": 1.72,
+      "volume": 261500,
+      "average_volume": 1258470,
+      "volume_ratio": 0.21,
+      "gap_pct": 1.8,
+      "recent_high": 5048.0,
+      "breakout_pct": -0.28,
+      "flagged": false
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "symbol": "BTC-USD",
+      "error": "Campi essenziali mancanti per BTC-USD"
+    },
+    {
+      "symbol": "ETH-USD",
+      "error": "Campi essenziali mancanti per ETH-USD"
+    },
+    {
+      "symbol": "SOL-USD",
+      "error": "Campi essenziali mancanti per SOL-USD"
+    }
+  ]
 }
