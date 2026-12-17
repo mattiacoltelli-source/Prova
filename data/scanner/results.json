@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:03:17.138143+00:00",
+  "generated_at": "2026-12-17T01:55:28.912163+00:00",
   "thresholds": {
     "volume_ratio": 2.0,
     "gap_pct": 4.0,
@@ -46,6 +46,20 @@
       "gap_pct": 4.3,
       "recent_high": 211.975,
       "breakout_pct": -14.55,
+      "flagged": true
+    },
+    {
+      "symbol": "6324.T",
+      "name": "HARMONIC DRIVE SYSTEMS",
+      "currency": "JPY",
+      "price": 5636.0,
+      "change_pct": 4.12,
+      "volume": 1949200,
+      "average_volume": 1827640,
+      "volume_ratio": 1.07,
+      "gap_pct": 2.7,
+      "recent_high": 5413.0,
+      "breakout_pct": 4.12,
       "flagged": true
     },
     {
@@ -105,17 +119,17 @@
       "flagged": true
     },
     {
-      "symbol": "6324.T",
-      "name": "HARMONIC DRIVE SYSTEMS",
+      "symbol": "6481.T",
+      "name": "THK CO LTD",
       "currency": "JPY",
-      "price": 5431.0,
-      "change_pct": 0.33,
-      "volume": 1417600,
-      "average_volume": 1827640,
-      "volume_ratio": 0.78,
-      "gap_pct": 2.7,
-      "recent_high": 5413.0,
-      "breakout_pct": 0.33,
+      "price": 5089.0,
+      "change_pct": 2.83,
+      "volume": 365400,
+      "average_volume": 1258470,
+      "volume_ratio": 0.29,
+      "gap_pct": 1.8,
+      "recent_high": 5048.0,
+      "breakout_pct": 0.81,
       "flagged": true
     },
     {
@@ -830,20 +844,6 @@
       "gap_pct": -1.16,
       "recent_high": 2.92,
       "breakout_pct": -13.7,
-      "flagged": false
-    },
-    {
-      "symbol": "6481.T",
-      "name": "THK CO LTD",
-      "currency": "JPY",
-      "price": 5034.0,
-      "change_pct": 1.72,
-      "volume": 261500,
-      "average_volume": 1258470,
-      "volume_ratio": 0.21,
-      "gap_pct": 1.8,
-      "recent_high": 5048.0,
-      "breakout_pct": -0.28,
       "flagged": false
     }
   ],
