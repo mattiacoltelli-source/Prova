@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:04:41.084567+00:00",
+  "generated_at": "2026-12-19T00:53:39.535429+00:00",
   "thresholds": {
     "volume_ratio": 2.0,
     "gap_pct": 4.0,
@@ -833,34 +833,6 @@
       "flagged": false
     },
     {
-      "symbol": "SOL-USD",
-      "name": "Solana USD",
-      "currency": "USD",
-      "price": 57.61,
-      "change_pct": 2.84,
-      "volume": 2960033792,
-      "average_volume": 3427308500,
-      "volume_ratio": 0.86,
-      "gap_pct": 0.01,
-      "recent_high": 73.9334,
-      "breakout_pct": -22.08,
-      "flagged": false
-    },
-    {
-      "symbol": "ETH-USD",
-      "name": "Ethereum USD",
-      "currency": "USD",
-      "price": 1518.18,
-      "change_pct": 5.75,
-      "volume": 11548035072,
-      "average_volume": 13579135791,
-      "volume_ratio": 0.85,
-      "gap_pct": -0.01,
-      "recent_high": 1722.6073,
-      "breakout_pct": -11.87,
-      "flagged": false
-    },
-    {
       "symbol": "RIOT",
       "name": "Riot Platforms, Inc.",
       "currency": "USD",
@@ -873,21 +845,20 @@
       "recent_high": 21.065,
       "breakout_pct": -12.7,
       "flagged": false
-    },
-    {
-      "symbol": "BTC-USD",
-      "name": "Bitcoin USD",
-      "currency": "USD",
-      "price": 45668.19,
-      "change_pct": 2.0,
-      "volume": 26230134784,
-      "average_volume": 39886804707,
-      "volume_ratio": 0.66,
-      "gap_pct": -0.01,
-      "recent_high": 61417.125,
-      "breakout_pct": -25.64,
-      "flagged": false
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "symbol": "BTC-USD",
+      "error": "Campi essenziali mancanti per BTC-USD"
+    },
+    {
+      "symbol": "ETH-USD",
+      "error": "Campi essenziali mancanti per ETH-USD"
+    },
+    {
+      "symbol": "SOL-USD",
+      "error": "Campi essenziali mancanti per SOL-USD"
+    }
+  ]
 }
