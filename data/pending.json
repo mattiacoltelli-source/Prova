@@ -1,15 +1,39 @@
 [
   {
     "asset": "AAPL",
+    "horizon": "1d",
+    "id": "19e8bea4-9724-4a35-a87d-ad411de30cf4",
+    "target_at": "2026-12-19T00:00:00+00:00"
+  },
+  {
+    "asset": "AAPL",
     "horizon": "1m",
     "id": "07b96000-9d5e-46c6-8f9b-e090f22d0a52",
     "target_at": "2027-01-16T00:00:00+00:00"
   },
   {
     "asset": "AAPL",
+    "horizon": "1m",
+    "id": "62a37507-f542-495b-8d2d-487ea32c72e7",
+    "target_at": "2027-01-17T00:00:00+00:00"
+  },
+  {
+    "asset": "AAPL",
     "horizon": "7d",
     "id": "0cabcc0a-4672-411a-af39-d1c42966ad80",
     "target_at": "2026-12-24T00:00:00+00:00"
+  },
+  {
+    "asset": "AMD",
+    "horizon": "1d",
+    "id": "60e31cac-aa6f-4f2f-a915-d917a7d3a44f",
+    "target_at": "2026-12-19T00:00:00+00:00"
+  },
+  {
+    "asset": "AMD",
+    "horizon": "1m",
+    "id": "3a99efc0-bfc2-4bd5-97e7-9b1fc2f3e1a5",
+    "target_at": "2027-01-17T00:00:00+00:00"
   },
   {
     "asset": "AMD",
@@ -25,9 +49,21 @@
   },
   {
     "asset": "MU",
+    "horizon": "1d",
+    "id": "07ee86eb-fb1d-4087-a1e6-95014c996931",
+    "target_at": "2026-12-19T00:00:00+00:00"
+  },
+  {
+    "asset": "MU",
     "horizon": "1m",
     "id": "7215e155-a7ad-4c5b-a8ae-6f66ded61e99",
     "target_at": "2027-01-16T00:00:00+00:00"
+  },
+  {
+    "asset": "MU",
+    "horizon": "1m",
+    "id": "f85dcde7-4c58-424c-afa8-773ddf8dab53",
+    "target_at": "2027-01-17T00:00:00+00:00"
   },
   {
     "asset": "MU",
@@ -37,9 +73,21 @@
   },
   {
     "asset": "NVDA",
+    "horizon": "1d",
+    "id": "b0fb2a21-0095-4092-b272-571653c6800e",
+    "target_at": "2026-12-19T00:00:00+00:00"
+  },
+  {
+    "asset": "NVDA",
     "horizon": "1m",
     "id": "6e0d08a6-5f62-4be5-8d4b-3b174fc5b6b4",
     "target_at": "2027-01-16T00:00:00+00:00"
+  },
+  {
+    "asset": "NVDA",
+    "horizon": "1m",
+    "id": "a83aae66-b731-4d3f-a1eb-e797b6c1bb21",
+    "target_at": "2027-01-17T00:00:00+00:00"
   },
   {
     "asset": "NVDA",
