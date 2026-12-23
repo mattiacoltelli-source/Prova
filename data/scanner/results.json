@@ -1,25 +1,11 @@
 {
-  "generated_at": "2026-12-22T23:57:16.837681+00:00",
+  "generated_at": "2026-12-23T01:45:04.264073+00:00",
   "thresholds": {
     "volume_ratio": 2.0,
     "gap_pct": 4.0,
     "breakout_pct": 0.0
   },
   "results": [
-    {
-      "symbol": "6324.T",
-      "name": "HARMONIC DRIVE SYSTEMS",
-      "currency": "JPY",
-      "price": 6327.0,
-      "change_pct": -4.04,
-      "volume": 7423900,
-      "average_volume": 2591665,
-      "volume_ratio": 2.86,
-      "gap_pct": -1.97,
-      "recent_high": 6635.0,
-      "breakout_pct": -4.64,
-      "flagged": true
-    },
     {
       "symbol": "TER",
       "name": "Teradyne, Inc.",
@@ -147,6 +133,34 @@
       "flagged": true
     },
     {
+      "symbol": "6481.T",
+      "name": "THK CO LTD",
+      "currency": "JPY",
+      "price": 5510.0,
+      "change_pct": 3.2,
+      "volume": 636100,
+      "average_volume": 1220450,
+      "volume_ratio": 0.52,
+      "gap_pct": -0.79,
+      "recent_high": 5430.0,
+      "breakout_pct": 1.47,
+      "flagged": true
+    },
+    {
+      "symbol": "6324.T",
+      "name": "HARMONIC DRIVE SYSTEMS",
+      "currency": "JPY",
+      "price": 6544.0,
+      "change_pct": 3.43,
+      "volume": 3446400,
+      "average_volume": 2870750,
+      "volume_ratio": 1.2,
+      "gap_pct": 0.36,
+      "recent_high": 6635.0,
+      "breakout_pct": -1.37,
+      "flagged": false
+    },
+    {
       "symbol": "PGR",
       "name": "Progressive Corporation (The)",
       "currency": "USD",
@@ -245,20 +259,6 @@
       "flagged": false
     },
     {
-      "symbol": "6481.T",
-      "name": "THK CO LTD",
-      "currency": "JPY",
-      "price": 5339.0,
-      "change_pct": -0.65,
-      "volume": 1130700,
-      "average_volume": 1228425,
-      "volume_ratio": 0.92,
-      "gap_pct": -0.82,
-      "recent_high": 5430.0,
-      "breakout_pct": -1.68,
-      "flagged": false
-    },
-    {
       "symbol": "XOM",
       "name": "ExxonMobil Holdings Corporation",
       "currency": "USD",
@@ -343,20 +343,6 @@
       "flagged": false
     },
     {
-      "symbol": "ETH-USD",
-      "name": "Ethereum USD",
-      "currency": "USD",
-      "price": 1548.19,
-      "change_pct": 4.23,
-      "volume": 11463768064,
-      "average_volume": 13504215569,
-      "volume_ratio": 0.85,
-      "gap_pct": -0.0,
-      "recent_high": 1695.778,
-      "breakout_pct": -8.7,
-      "flagged": false
-    },
-    {
       "symbol": "IONQ",
       "name": "IonQ, Inc.",
       "currency": "USD",
@@ -385,20 +371,6 @@
       "flagged": false
     },
     {
-      "symbol": "SOL-USD",
-      "name": "Solana USD",
-      "currency": "USD",
-      "price": 60.47,
-      "change_pct": 4.31,
-      "volume": 2930931456,
-      "average_volume": 3494881509,
-      "volume_ratio": 0.84,
-      "gap_pct": -0.0,
-      "recent_high": 73.5255,
-      "breakout_pct": -17.76,
-      "flagged": false
-    },
-    {
       "symbol": "META",
       "name": "Meta Platforms, Inc.",
       "currency": "USD",
@@ -410,20 +382,6 @@
       "gap_pct": 1.05,
       "recent_high": 735.88,
       "breakout_pct": -0.52,
-      "flagged": false
-    },
-    {
-      "symbol": "BTC-USD",
-      "name": "Bitcoin USD",
-      "currency": "USD",
-      "price": 48042.05,
-      "change_pct": 6.77,
-      "volume": 30620540928,
-      "average_volume": 39158295214,
-      "volume_ratio": 0.78,
-      "gap_pct": -0.0,
-      "recent_high": 60655.293,
-      "breakout_pct": -20.79,
       "flagged": false
     },
     {
@@ -889,5 +847,18 @@
       "flagged": false
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "symbol": "BTC-USD",
+      "error": "Campi essenziali mancanti per BTC-USD"
+    },
+    {
+      "symbol": "ETH-USD",
+      "error": "Campi essenziali mancanti per ETH-USD"
+    },
+    {
+      "symbol": "SOL-USD",
+      "error": "Campi essenziali mancanti per SOL-USD"
+    }
+  ]
 }
