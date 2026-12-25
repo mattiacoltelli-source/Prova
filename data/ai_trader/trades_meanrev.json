@@ -1,6 +1,14 @@
 {
   "closed": [
     {
+      "entry_date": "2026-12-15",
+      "entry_price": 1352.26,
+      "exit_date": "2026-12-25",
+      "exit_price": 1349.81,
+      "return_pct": -0.18,
+      "symbol": "LLY"
+    },
+    {
       "entry_date": "2026-12-18",
       "entry_price": 3.65,
       "exit_date": "2026-12-24",
@@ -1835,39 +1843,74 @@
   ],
   "open": [
     {
+      "entry_date": "2026-12-25",
+      "entry_price": 481.1,
+      "mark_price": 481.1,
+      "return_pct": 0.0,
+      "symbol": "AMD"
+    },
+    {
+      "entry_date": "2026-12-25",
+      "entry_price": 184.79,
+      "mark_price": 184.79,
+      "return_pct": 0.0,
+      "symbol": "ARM"
+    },
+    {
+      "entry_date": "2026-12-25",
+      "entry_price": 57.07,
+      "mark_price": 57.07,
+      "return_pct": 0.0,
+      "symbol": "INTC"
+    },
+    {
+      "entry_date": "2026-12-25",
+      "entry_price": 31.02,
+      "mark_price": 31.02,
+      "return_pct": 0.0,
+      "symbol": "IONQ"
+    },
+    {
+      "entry_date": "2026-12-25",
+      "entry_price": 2.86,
+      "mark_price": 2.86,
+      "return_pct": 0.0,
+      "symbol": "LCID"
+    },
+    {
+      "entry_date": "2026-12-25",
+      "entry_price": 185.55,
+      "mark_price": 185.55,
+      "return_pct": 0.0,
+      "symbol": "VRT"
+    },
+    {
       "entry_date": "2026-12-24",
       "entry_price": 771.03,
-      "mark_price": 771.03,
-      "return_pct": 0.0,
+      "mark_price": 760.19,
+      "return_pct": -1.41,
       "symbol": "MU"
     },
     {
       "entry_date": "2026-12-24",
       "entry_price": 226.39,
-      "mark_price": 226.39,
-      "return_pct": 0.0,
+      "mark_price": 220.35,
+      "return_pct": -2.67,
       "symbol": "TER"
     },
     {
       "entry_date": "2026-12-19",
       "entry_price": 31.75,
-      "mark_price": 33.01,
-      "return_pct": 3.97,
+      "mark_price": 33.29,
+      "return_pct": 4.85,
       "symbol": "NKE"
     },
     {
       "entry_date": "2026-12-19",
       "entry_price": 38.49,
-      "mark_price": 39.28,
-      "return_pct": 2.05,
+      "mark_price": 39.61,
+      "return_pct": 2.91,
       "symbol": "NVO"
-    },
-    {
-      "entry_date": "2026-12-15",
-      "entry_price": 1352.26,
-      "mark_price": 1329.23,
-      "return_pct": -1.7,
-      "symbol": "LLY"
     }
   ]
 }
