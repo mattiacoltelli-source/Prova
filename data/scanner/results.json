@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:49:18.128594+00:00",
+  "generated_at": "2026-12-25T20:05:47.249174+00:00",
   "thresholds": {
     "volume_ratio": 2.0,
     "gap_pct": 4.0,
@@ -10,14 +10,14 @@
       "symbol": "6324.T",
       "name": "HARMONIC DRIVE SYSTEMS",
       "currency": "JPY",
-      "price": 6684.0,
-      "change_pct": -2.91,
-      "volume": 9021900,
+      "price": 6490.0,
+      "change_pct": -5.72,
+      "volume": 21841000,
       "average_volume": 3607230,
-      "volume_ratio": 2.5,
+      "volume_ratio": 6.05,
       "gap_pct": -1.45,
       "recent_high": 6914.0,
-      "breakout_pct": -3.33,
+      "breakout_pct": -6.13,
       "flagged": true
     },
     {
@@ -29,7 +29,7 @@
       "volume": 14677703,
       "average_volume": 31850140,
       "volume_ratio": 0.46,
-      "gap_pct": -0.47,
+      "gap_pct": -0.36,
       "recent_high": 27.51,
       "breakout_pct": 0.62,
       "flagged": true
@@ -43,7 +43,7 @@
       "volume": 18554143,
       "average_volume": 41657430,
       "volume_ratio": 0.45,
-      "gap_pct": 0.74,
+      "gap_pct": 0.82,
       "recent_high": 64.91,
       "breakout_pct": 1.05,
       "flagged": true
@@ -85,7 +85,7 @@
       "volume": 13949829,
       "average_volume": 42550280,
       "volume_ratio": 0.33,
-      "gap_pct": 0.58,
+      "gap_pct": 0.52,
       "recent_high": 273.5,
       "breakout_pct": 0.26,
       "flagged": true
@@ -127,9 +127,23 @@
       "volume": 34265664,
       "average_volume": 38316780,
       "volume_ratio": 0.89,
-      "gap_pct": 3.95,
+      "gap_pct": 3.99,
       "recent_high": 87.41,
       "breakout_pct": -24.61,
+      "flagged": false
+    },
+    {
+      "symbol": "BTC-USD",
+      "name": "Bitcoin USD",
+      "currency": "USD",
+      "price": 49440.01,
+      "change_pct": 1.8,
+      "volume": 27360591872,
+      "average_volume": 30630003732,
+      "volume_ratio": 0.89,
+      "gap_pct": 0.01,
+      "recent_high": 51023.4492,
+      "breakout_pct": -3.1,
       "flagged": false
     },
     {
@@ -144,6 +158,34 @@
       "gap_pct": 0.27,
       "recent_high": 3.92,
       "breakout_pct": -0.26,
+      "flagged": false
+    },
+    {
+      "symbol": "ETH-USD",
+      "name": "Ethereum USD",
+      "currency": "USD",
+      "price": 1576.4,
+      "change_pct": 2.06,
+      "volume": 9145688064,
+      "average_volume": 11398222433,
+      "volume_ratio": 0.8,
+      "gap_pct": 0.01,
+      "recent_high": 1601.1719,
+      "breakout_pct": -1.55,
+      "flagged": false
+    },
+    {
+      "symbol": "SOL-USD",
+      "name": "Solana USD",
+      "currency": "USD",
+      "price": 60.97,
+      "change_pct": 1.18,
+      "volume": 1958989568,
+      "average_volume": 2892102783,
+      "volume_ratio": 0.68,
+      "gap_pct": 0.0,
+      "recent_high": 63.2027,
+      "breakout_pct": -3.53,
       "flagged": false
     },
     {
@@ -189,6 +231,20 @@
       "flagged": false
     },
     {
+      "symbol": "6481.T",
+      "name": "THK CO LTD",
+      "currency": "JPY",
+      "price": 5446.0,
+      "change_pct": -2.19,
+      "volume": 734200,
+      "average_volume": 1233575,
+      "volume_ratio": 0.6,
+      "gap_pct": -1.15,
+      "recent_high": 5639.0,
+      "breakout_pct": -3.42,
+      "flagged": false
+    },
+    {
       "symbol": "COIN",
       "name": "Coinbase Global, Inc.",
       "currency": "USD",
@@ -197,7 +253,7 @@
       "volume": 5863513,
       "average_volume": 10394180,
       "volume_ratio": 0.56,
-      "gap_pct": 3.03,
+      "gap_pct": 3.02,
       "recent_high": 113.62,
       "breakout_pct": -10.47,
       "flagged": false
@@ -211,7 +267,7 @@
       "volume": 17539448,
       "average_volume": 32748155,
       "volume_ratio": 0.54,
-      "gap_pct": 0.38,
+      "gap_pct": 0.54,
       "recent_high": 13.955,
       "breakout_pct": -5.77,
       "flagged": false
@@ -239,7 +295,7 @@
       "volume": 6378772,
       "average_volume": 12112315,
       "volume_ratio": 0.53,
-      "gap_pct": 1.05,
+      "gap_pct": 0.87,
       "recent_high": 3.355,
       "breakout_pct": -14.75,
       "flagged": false
@@ -295,7 +351,7 @@
       "volume": 116821516,
       "average_volume": 275696365,
       "volume_ratio": 0.42,
-      "gap_pct": -0.55,
+      "gap_pct": -0.56,
       "recent_high": 159.98,
       "breakout_pct": -11.35,
       "flagged": false
@@ -309,7 +365,7 @@
       "volume": 39582188,
       "average_volume": 96844765,
       "volume_ratio": 0.41,
-      "gap_pct": -0.74,
+      "gap_pct": -0.67,
       "recent_high": 63.92,
       "breakout_pct": -10.72,
       "flagged": false
@@ -323,7 +379,7 @@
       "volume": 13762933,
       "average_volume": 34825630,
       "volume_ratio": 0.4,
-      "gap_pct": 1.26,
+      "gap_pct": 1.33,
       "recent_high": 430.5,
       "breakout_pct": -8.59,
       "flagged": false
@@ -337,7 +393,7 @@
       "volume": 1312742,
       "average_volume": 3295355,
       "volume_ratio": 0.4,
-      "gap_pct": -1.33,
+      "gap_pct": -1.25,
       "recent_high": 260.5,
       "breakout_pct": -15.41,
       "flagged": false
@@ -351,7 +407,7 @@
       "volume": 15601336,
       "average_volume": 39667475,
       "volume_ratio": 0.39,
-      "gap_pct": -0.8,
+      "gap_pct": -0.78,
       "recent_high": 877.0,
       "breakout_pct": -13.32,
       "flagged": false
@@ -365,7 +421,7 @@
       "volume": 7639912,
       "average_volume": 19771290,
       "volume_ratio": 0.39,
-      "gap_pct": -0.12,
+      "gap_pct": 0.03,
       "recent_high": 210.97,
       "breakout_pct": -1.33,
       "flagged": false
@@ -393,7 +449,7 @@
       "volume": 44347471,
       "average_volume": 115570900,
       "volume_ratio": 0.38,
-      "gap_pct": 1.03,
+      "gap_pct": 1.01,
       "recent_high": 159.9,
       "breakout_pct": -2.97,
       "flagged": false
@@ -421,7 +477,7 @@
       "volume": 3862046,
       "average_volume": 10461270,
       "volume_ratio": 0.37,
-      "gap_pct": 0.04,
+      "gap_pct": 0.05,
       "recent_high": 42.17,
       "breakout_pct": -6.07,
       "flagged": false
@@ -435,7 +491,7 @@
       "volume": 13247148,
       "average_volume": 35611240,
       "volume_ratio": 0.37,
-      "gap_pct": 0.69,
+      "gap_pct": 0.72,
       "recent_high": 301.68,
       "breakout_pct": -2.91,
       "flagged": false
@@ -477,7 +533,7 @@
       "volume": 5385109,
       "average_volume": 14756500,
       "volume_ratio": 0.36,
-      "gap_pct": 0.12,
+      "gap_pct": 0.21,
       "recent_high": 737.0,
       "breakout_pct": -0.01,
       "flagged": false
@@ -505,7 +561,7 @@
       "volume": 2016601,
       "average_volume": 5838605,
       "volume_ratio": 0.35,
-      "gap_pct": -0.76,
+      "gap_pct": -0.85,
       "recent_high": 199.69,
       "breakout_pct": -7.46,
       "flagged": false
@@ -519,7 +575,7 @@
       "volume": 9151990,
       "average_volume": 26973740,
       "volume_ratio": 0.34,
-      "gap_pct": -0.65,
+      "gap_pct": -0.6,
       "recent_high": 515.64,
       "breakout_pct": -6.7,
       "flagged": false
@@ -575,7 +631,7 @@
       "volume": 7330184,
       "average_volume": 23624360,
       "volume_ratio": 0.31,
-      "gap_pct": 0.66,
+      "gap_pct": 0.6,
       "recent_high": 298.15,
       "breakout_pct": -3.0,
       "flagged": false
@@ -659,7 +715,7 @@
       "volume": 12929927,
       "average_volume": 45236015,
       "volume_ratio": 0.29,
-      "gap_pct": 0.35,
+      "gap_pct": 0.34,
       "recent_high": 359.5,
       "breakout_pct": -3.85,
       "flagged": false
@@ -715,7 +771,7 @@
       "volume": 783533,
       "average_volume": 2659135,
       "volume_ratio": 0.29,
-      "gap_pct": 0.15,
+      "gap_pct": 0.55,
       "recent_high": 238.45,
       "breakout_pct": -1.66,
       "flagged": false
@@ -729,7 +785,7 @@
       "volume": 9754935,
       "average_volume": 35012820,
       "volume_ratio": 0.28,
-      "gap_pct": 0.0,
+      "gap_pct": 0.09,
       "recent_high": 403.0,
       "breakout_pct": -1.15,
       "flagged": false
@@ -743,7 +799,7 @@
       "volume": 598533,
       "average_volume": 2178745,
       "volume_ratio": 0.27,
-      "gap_pct": 0.02,
+      "gap_pct": 0.0,
       "recent_high": 533.94,
       "breakout_pct": -4.81,
       "flagged": false
@@ -757,7 +813,7 @@
       "volume": 7264202,
       "average_volume": 28076045,
       "volume_ratio": 0.26,
-      "gap_pct": 0.98,
+      "gap_pct": 1.1,
       "recent_high": 500.47,
       "breakout_pct": -6.76,
       "flagged": false
@@ -805,20 +861,6 @@
       "flagged": false
     },
     {
-      "symbol": "6481.T",
-      "name": "THK CO LTD",
-      "currency": "JPY",
-      "price": 5461.0,
-      "change_pct": -1.92,
-      "volume": 296000,
-      "average_volume": 1233575,
-      "volume_ratio": 0.24,
-      "gap_pct": -1.15,
-      "recent_high": 5639.0,
-      "breakout_pct": -3.16,
-      "flagged": false
-    },
-    {
       "symbol": "PG",
       "name": "Procter & Gamble Company (The)",
       "currency": "USD",
@@ -847,18 +889,5 @@
       "flagged": false
     }
   ],
-  "errors": [
-    {
-      "symbol": "BTC-USD",
-      "error": "Campi essenziali mancanti per BTC-USD"
-    },
-    {
-      "symbol": "ETH-USD",
-      "error": "Campi essenziali mancanti per ETH-USD"
-    },
-    {
-      "symbol": "SOL-USD",
-      "error": "Campi essenziali mancanti per SOL-USD"
-    }
-  ]
+  "errors": []
 }
