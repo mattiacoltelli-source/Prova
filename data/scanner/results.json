@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:33:38.531436+00:00",
+  "generated_at": "2026-12-26T01:46:18.029712+00:00",
   "thresholds": {
     "volume_ratio": 2.0,
     "gap_pct": 4.0,
@@ -144,48 +144,6 @@
       "gap_pct": 0.27,
       "recent_high": 3.92,
       "breakout_pct": -0.26,
-      "flagged": false
-    },
-    {
-      "symbol": "BTC-USD",
-      "name": "Bitcoin USD",
-      "currency": "USD",
-      "price": 49905.86,
-      "change_pct": 1.47,
-      "volume": 25562951680,
-      "average_volume": 30630003732,
-      "volume_ratio": 0.83,
-      "gap_pct": 0.01,
-      "recent_high": 51023.4492,
-      "breakout_pct": -2.19,
-      "flagged": false
-    },
-    {
-      "symbol": "ETH-USD",
-      "name": "Ethereum USD",
-      "currency": "USD",
-      "price": 1588.13,
-      "change_pct": 1.8,
-      "volume": 8991629312,
-      "average_volume": 11398222433,
-      "volume_ratio": 0.79,
-      "gap_pct": 0.01,
-      "recent_high": 1601.1719,
-      "breakout_pct": -0.81,
-      "flagged": false
-    },
-    {
-      "symbol": "SOL-USD",
-      "name": "Solana USD",
-      "currency": "USD",
-      "price": 61.38,
-      "change_pct": 0.33,
-      "volume": 1929447552,
-      "average_volume": 2892102783,
-      "volume_ratio": 0.67,
-      "gap_pct": 0.0,
-      "recent_high": 63.2027,
-      "breakout_pct": -2.88,
       "flagged": false
     },
     {
@@ -889,5 +847,18 @@
       "flagged": false
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "symbol": "BTC-USD",
+      "error": "Campi essenziali mancanti per BTC-USD"
+    },
+    {
+      "symbol": "ETH-USD",
+      "error": "Campi essenziali mancanti per ETH-USD"
+    },
+    {
+      "symbol": "SOL-USD",
+      "error": "Campi essenziali mancanti per SOL-USD"
+    }
+  ]
 }
