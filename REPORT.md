@@ -1,21 +1,21 @@
-# Report accuratezza — aggiornato al 2026-12-28T12:15:59.048945+00:00
+# Report accuratezza — aggiornato al 2026-12-29T02:56:55.118653+00:00
 
-**Previsioni valutate: 307 — accuratezza complessiva: 36.5%**
+**Previsioni valutate: 315 — accuratezza complessiva: 37.8%**
 
 ## Per asset / orizzonte
 
 | Asset | Orizzonte | N | Accuratezza |
 |---|---|---|---|
-| AAPL | 1d | 50 | 42.0% |
+| AAPL | 1d | 52 | 44.2% |
 | AAPL | 1m | 30 | 33.3% |
 | AAPL | 7d | 27 | 55.6% |
-| AMD | 1d | 31 | 22.6% |
+| AMD | 1d | 33 | 27.3% |
 | AMD | 1m | 11 | 9.1% |
 | AMD | 7d | 8 | 37.5% |
-| MU | 1d | 26 | 46.2% |
+| MU | 1d | 28 | 46.4% |
 | MU | 1m | 9 | 11.1% |
 | MU | 7d | 7 | 14.3% |
-| NVDA | 1d | 51 | 39.2% |
+| NVDA | 1d | 53 | 41.5% |
 | NVDA | 1m | 30 | 40.0% |
 | NVDA | 7d | 27 | 33.3% |
 
@@ -23,22 +23,22 @@
 
 | Predetto \ Reale | UP | DOWN | FLAT |
 |---|---|---|---|
-| UP | 19 | 30 | 42 |
+| UP | 19 | 30 | 43 |
 | DOWN | 10 | 9 | 8 |
-| FLAT | 52 | 53 | 84 |
+| FLAT | 52 | 53 | 91 |
 
 ## Calibrazione (confidence dichiarata vs accuratezza reale)
 
 | Fascia confidence | N | Accuratezza |
 |---|---|---|
-| bassa (0-49) | 231 | 32.9% |
+| bassa (0-49) | 239 | 34.7% |
 | media (50-74) | 65 | 46.2% |
 | alta (75-100) | 11 | 54.5% |
 
 ## Probabilità (Brier Score, Log Loss)
 
-- Brier Score: **0.6727** (n=235; range 0-2, più basso è meglio)
-- Log Loss: **1.1097** (n=235; più basso è meglio)
+- Brier Score: **0.6675** (n=243; range 0-2, più basso è meglio)
+- Log Loss: **1.1021** (n=243; più basso è meglio)
 - Riferimento "non informativo" (probabilità sempre 33.3%/33.3%/33.3%): Brier 0.667, Log Loss 1.099 — l'agente deve fare meglio di questo per aggiungere valore.
 - 72 previsioni valutate sono precedenti all'introduzione delle probabilità (2026-09-18) ed escluse da queste due metriche.
 
@@ -52,15 +52,15 @@ descritte in `src/config.py` (`PROMPT_VERSION`).
 |---|---|---|
 | v1 | 66 | 48.5% |
 | v2 | 138 | 36.2% |
-| v3 | 103 | 29.1% |
+| v3 | 111 | 33.3% |
 
 ## Confronto con baseline naive
 
 - Random (3 classi equiprobabili): 33.3%
-- Persistenza (ripete l'ultimo esito reale osservato): 49.5% (n=295)
-- Classe più frequente (frequenza storica su decenni di prezzi, pesata sullo stesso mix asset/orizzonte): 44.3% (n=307)
-- Chronos-Bolt-tiny (Amazon, open-source — previsione numerica pura su serie storiche, zero news/macro/fondamentali): 35.7% (n=129)
-- **Agente AI: 36.5%**
+- Persistenza (ripete l'ultimo esito reale osservato): 50.5% (n=303)
+- Classe più frequente (frequenza storica su decenni di prezzi, pesata sullo stesso mix asset/orizzonte): 44.4% (n=315)
+- Chronos-Bolt-tiny (Amazon, open-source — previsione numerica pura su serie storiche, zero news/macro/fondamentali): 38.0% (n=137)
+- **Agente AI: 37.8%**
 
 > La baseline "classe più frequente" è la più dura delle tre: è
 > l'accuratezza di chi prevede sempre la stessa classe senza
