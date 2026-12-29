@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:58:22.638973+00:00",
+  "generated_at": "2026-12-29T02:36:09.702045+00:00",
   "thresholds": {
     "volume_ratio": 2.0,
     "gap_pct": 4.0,
@@ -15,7 +15,7 @@
       "volume": 25797352,
       "average_volume": 39676889,
       "volume_ratio": 0.65,
-      "gap_pct": -4.28,
+      "gap_pct": -4.39,
       "recent_high": 87.41,
       "breakout_pct": -27.24,
       "flagged": true
@@ -29,7 +29,7 @@
       "volume": 6673712,
       "average_volume": 10453484,
       "volume_ratio": 0.64,
-      "gap_pct": -4.41,
+      "gap_pct": -4.37,
       "recent_high": 113.62,
       "breakout_pct": -13.68,
       "flagged": true
@@ -57,7 +57,7 @@
       "volume": 19385145,
       "average_volume": 30872900,
       "volume_ratio": 0.63,
-      "gap_pct": -4.44,
+      "gap_pct": -4.19,
       "recent_high": 28.3,
       "breakout_pct": -5.55,
       "flagged": true
@@ -71,10 +71,24 @@
       "volume": 15261755,
       "average_volume": 34661568,
       "volume_ratio": 0.44,
-      "gap_pct": 0.04,
+      "gap_pct": 0.09,
       "recent_high": 403.0,
       "breakout_pct": 0.28,
       "flagged": true
+    },
+    {
+      "symbol": "6324.T",
+      "name": "HARMONIC DRIVE SYSTEMS",
+      "currency": "JPY",
+      "price": 6953.0,
+      "change_pct": 3.08,
+      "volume": 6574900,
+      "average_volume": 5279695,
+      "volume_ratio": 1.25,
+      "gap_pct": 1.01,
+      "recent_high": 7006.0,
+      "breakout_pct": -0.76,
+      "flagged": false
     },
     {
       "symbol": "UPST",
@@ -99,7 +113,7 @@
       "volume": 12688197,
       "average_volume": 12153916,
       "volume_ratio": 1.04,
-      "gap_pct": -2.8,
+      "gap_pct": -2.45,
       "recent_high": 3.355,
       "breakout_pct": -14.75,
       "flagged": false
@@ -169,7 +183,7 @@
       "volume": 2582386,
       "average_volume": 3205905,
       "volume_ratio": 0.81,
-      "gap_pct": -1.34,
+      "gap_pct": -1.39,
       "recent_high": 260.5,
       "breakout_pct": -12.45,
       "flagged": false
@@ -183,7 +197,7 @@
       "volume": 26413419,
       "average_volume": 33044737,
       "volume_ratio": 0.8,
-      "gap_pct": -1.9,
+      "gap_pct": -1.98,
       "recent_high": 13.955,
       "breakout_pct": -8.92,
       "flagged": false
@@ -197,7 +211,7 @@
       "volume": 70384115,
       "average_volume": 93190816,
       "volume_ratio": 0.76,
-      "gap_pct": -1.95,
+      "gap_pct": -1.89,
       "recent_high": 63.92,
       "breakout_pct": -8.57,
       "flagged": false
@@ -211,7 +225,7 @@
       "volume": 18380935,
       "average_volume": 24467589,
       "volume_ratio": 0.75,
-      "gap_pct": 0.17,
+      "gap_pct": 0.26,
       "recent_high": 133.0,
       "breakout_pct": -6.52,
       "flagged": false
@@ -337,7 +351,7 @@
       "volume": 21754201,
       "average_volume": 34143426,
       "volume_ratio": 0.64,
-      "gap_pct": -1.17,
+      "gap_pct": -1.14,
       "recent_high": 430.5,
       "breakout_pct": -10.38,
       "flagged": false
@@ -365,7 +379,7 @@
       "volume": 8686036,
       "average_volume": 14247547,
       "volume_ratio": 0.61,
-      "gap_pct": -1.39,
+      "gap_pct": -1.42,
       "recent_high": 744.64,
       "breakout_pct": -2.09,
       "flagged": false
@@ -379,7 +393,7 @@
       "volume": 11763182,
       "average_volume": 19290800,
       "volume_ratio": 0.61,
-      "gap_pct": -1.31,
+      "gap_pct": -1.17,
       "recent_high": 210.97,
       "breakout_pct": -1.97,
       "flagged": false
@@ -421,7 +435,7 @@
       "volume": 14662153,
       "average_volume": 24982400,
       "volume_ratio": 0.59,
-      "gap_pct": -1.58,
+      "gap_pct": -1.64,
       "recent_high": 515.64,
       "breakout_pct": -6.11,
       "flagged": false
@@ -491,7 +505,7 @@
       "volume": 19947080,
       "average_volume": 35910458,
       "volume_ratio": 0.56,
-      "gap_pct": -3.06,
+      "gap_pct": -3.27,
       "recent_high": 6.56,
       "breakout_pct": -24.54,
       "flagged": false
@@ -505,7 +519,7 @@
       "volume": 12716171,
       "average_volume": 23046426,
       "volume_ratio": 0.55,
-      "gap_pct": -1.35,
+      "gap_pct": -1.29,
       "recent_high": 298.15,
       "breakout_pct": -4.16,
       "flagged": false
@@ -533,7 +547,7 @@
       "volume": 4922589,
       "average_volume": 9354800,
       "volume_ratio": 0.53,
-      "gap_pct": -0.7,
+      "gap_pct": -0.65,
       "recent_high": 60.645,
       "breakout_pct": -6.32,
       "flagged": false
@@ -589,7 +603,7 @@
       "volume": 22678170,
       "average_volume": 44246368,
       "volume_ratio": 0.51,
-      "gap_pct": 0.35,
+      "gap_pct": 0.36,
       "recent_high": 359.44,
       "breakout_pct": -4.36,
       "flagged": false
@@ -606,20 +620,6 @@
       "gap_pct": -0.17,
       "recent_high": 447.54,
       "breakout_pct": -0.1,
-      "flagged": false
-    },
-    {
-      "symbol": "6324.T",
-      "name": "HARMONIC DRIVE SYSTEMS",
-      "currency": "JPY",
-      "price": 6892.0,
-      "change_pct": 2.18,
-      "volume": 2635500,
-      "average_volume": 5279695,
-      "volume_ratio": 0.5,
-      "gap_pct": 1.01,
-      "recent_high": 7006.0,
-      "breakout_pct": -1.63,
       "flagged": false
     },
     {
@@ -673,7 +673,7 @@
       "volume": 16555533,
       "average_volume": 34819221,
       "volume_ratio": 0.48,
-      "gap_pct": -1.25,
+      "gap_pct": -1.23,
       "recent_high": 301.68,
       "breakout_pct": -3.82,
       "flagged": false
@@ -729,7 +729,7 @@
       "volume": 4843184,
       "average_volume": 11346068,
       "volume_ratio": 0.43,
-      "gap_pct": -1.02,
+      "gap_pct": -1.17,
       "recent_high": 278.37,
       "breakout_pct": -6.86,
       "flagged": false
@@ -757,7 +757,7 @@
       "volume": 2398910,
       "average_volume": 5666437,
       "volume_ratio": 0.42,
-      "gap_pct": -2.45,
+      "gap_pct": -2.52,
       "recent_high": 199.69,
       "breakout_pct": -6.29,
       "flagged": false
@@ -785,7 +785,7 @@
       "volume": 1832617,
       "average_volume": 4585547,
       "volume_ratio": 0.4,
-      "gap_pct": -0.34,
+      "gap_pct": -0.47,
       "recent_high": 191.56,
       "breakout_pct": -4.76,
       "flagged": false
@@ -799,7 +799,7 @@
       "volume": 852628,
       "average_volume": 2134711,
       "volume_ratio": 0.4,
-      "gap_pct": 0.23,
+      "gap_pct": 0.47,
       "recent_high": 533.94,
       "breakout_pct": -4.43,
       "flagged": false
@@ -836,14 +836,14 @@
       "symbol": "6481.T",
       "name": "THK CO LTD",
       "currency": "JPY",
-      "price": 5475.0,
-      "change_pct": 1.41,
-      "volume": 205700,
+      "price": 5473.0,
+      "change_pct": 1.37,
+      "volume": 351300,
       "average_volume": 1173115,
-      "volume_ratio": 0.18,
+      "volume_ratio": 0.3,
       "gap_pct": -0.04,
       "recent_high": 5639.0,
-      "breakout_pct": -2.91,
+      "breakout_pct": -2.94,
       "flagged": false
     }
   ],
