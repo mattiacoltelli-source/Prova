@@ -1,25 +1,11 @@
 {
-  "generated_at": "2026-12-28T23:56:49.446618+00:00",
+  "generated_at": "2026-12-29T00:58:22.638973+00:00",
   "thresholds": {
     "volume_ratio": 2.0,
     "gap_pct": 4.0,
     "breakout_pct": 0.0
   },
   "results": [
-    {
-      "symbol": "6324.T",
-      "name": "HARMONIC DRIVE SYSTEMS",
-      "currency": "JPY",
-      "price": 6745.0,
-      "change_pct": 3.93,
-      "volume": 14823200,
-      "average_volume": 4614920,
-      "volume_ratio": 3.21,
-      "gap_pct": 1.51,
-      "recent_high": 7006.0,
-      "breakout_pct": -3.73,
-      "flagged": true
-    },
     {
       "symbol": "MSTR",
       "name": "Strategy Inc",
@@ -161,20 +147,6 @@
       "flagged": false
     },
     {
-      "symbol": "BTC-USD",
-      "name": "Bitcoin USD",
-      "currency": "USD",
-      "price": 48936.3,
-      "change_pct": -0.64,
-      "volume": 21023332352,
-      "average_volume": 24978462402,
-      "volume_ratio": 0.84,
-      "gap_pct": 0.01,
-      "recent_high": 51023.4492,
-      "breakout_pct": -4.09,
-      "flagged": false
-    },
-    {
       "symbol": "SOFI",
       "name": "SoFi Technologies, Inc.",
       "currency": "USD",
@@ -217,20 +189,6 @@
       "flagged": false
     },
     {
-      "symbol": "ETH-USD",
-      "name": "Ethereum USD",
-      "currency": "USD",
-      "price": 1571.52,
-      "change_pct": -0.39,
-      "volume": 7036155392,
-      "average_volume": 9194475491,
-      "volume_ratio": 0.77,
-      "gap_pct": 0.01,
-      "recent_high": 1623.6746,
-      "breakout_pct": -3.21,
-      "flagged": false
-    },
-    {
       "symbol": "INTC",
       "name": "Intel Corporation",
       "currency": "USD",
@@ -270,20 +228,6 @@
       "gap_pct": -1.2,
       "recent_high": 37.0,
       "breakout_pct": -8.95,
-      "flagged": false
-    },
-    {
-      "symbol": "6481.T",
-      "name": "THK CO LTD",
-      "currency": "JPY",
-      "price": 5498.0,
-      "change_pct": 0.95,
-      "volume": 843400,
-      "average_volume": 1203215,
-      "volume_ratio": 0.7,
-      "gap_pct": -0.17,
-      "recent_high": 5639.0,
-      "breakout_pct": -2.5,
       "flagged": false
     },
     {
@@ -396,20 +340,6 @@
       "gap_pct": -1.17,
       "recent_high": 430.5,
       "breakout_pct": -10.38,
-      "flagged": false
-    },
-    {
-      "symbol": "SOL-USD",
-      "name": "Solana USD",
-      "currency": "USD",
-      "price": 59.98,
-      "change_pct": 0.37,
-      "volume": 1450845952,
-      "average_volume": 2298813427,
-      "volume_ratio": 0.63,
-      "gap_pct": 0.0,
-      "recent_high": 63.2027,
-      "breakout_pct": -5.1,
       "flagged": false
     },
     {
@@ -679,6 +609,20 @@
       "flagged": false
     },
     {
+      "symbol": "6324.T",
+      "name": "HARMONIC DRIVE SYSTEMS",
+      "currency": "JPY",
+      "price": 6892.0,
+      "change_pct": 2.18,
+      "volume": 2635500,
+      "average_volume": 5279695,
+      "volume_ratio": 0.5,
+      "gap_pct": 1.01,
+      "recent_high": 7006.0,
+      "breakout_pct": -1.63,
+      "flagged": false
+    },
+    {
       "symbol": "VRT",
       "name": "Vertiv Holdings, LLC",
       "currency": "USD",
@@ -887,7 +831,34 @@
       "recent_high": 49.35,
       "breakout_pct": -4.3,
       "flagged": false
+    },
+    {
+      "symbol": "6481.T",
+      "name": "THK CO LTD",
+      "currency": "JPY",
+      "price": 5475.0,
+      "change_pct": 1.41,
+      "volume": 205700,
+      "average_volume": 1173115,
+      "volume_ratio": 0.18,
+      "gap_pct": -0.04,
+      "recent_high": 5639.0,
+      "breakout_pct": -2.91,
+      "flagged": false
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "symbol": "BTC-USD",
+      "error": "Campi essenziali mancanti per BTC-USD"
+    },
+    {
+      "symbol": "ETH-USD",
+      "error": "Campi essenziali mancanti per ETH-USD"
+    },
+    {
+      "symbol": "SOL-USD",
+      "error": "Campi essenziali mancanti per SOL-USD"
+    }
+  ]
 }
