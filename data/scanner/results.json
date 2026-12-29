@@ -1,11 +1,25 @@
 {
-  "generated_at": "2026-12-29T02:36:09.702045+00:00",
+  "generated_at": "2026-12-29T03:59:54.045757+00:00",
   "thresholds": {
     "volume_ratio": 2.0,
     "gap_pct": 4.0,
     "breakout_pct": 0.0
   },
   "results": [
+    {
+      "symbol": "6324.T",
+      "name": "HARMONIC DRIVE SYSTEMS",
+      "currency": "JPY",
+      "price": 7092.0,
+      "change_pct": 5.14,
+      "volume": 8046000,
+      "average_volume": 5279695,
+      "volume_ratio": 1.52,
+      "gap_pct": 1.01,
+      "recent_high": 7006.0,
+      "breakout_pct": 1.23,
+      "flagged": true
+    },
     {
       "symbol": "MSTR",
       "name": "Strategy Inc",
@@ -75,20 +89,6 @@
       "recent_high": 403.0,
       "breakout_pct": 0.28,
       "flagged": true
-    },
-    {
-      "symbol": "6324.T",
-      "name": "HARMONIC DRIVE SYSTEMS",
-      "currency": "JPY",
-      "price": 6953.0,
-      "change_pct": 3.08,
-      "volume": 6574900,
-      "average_volume": 5279695,
-      "volume_ratio": 1.25,
-      "gap_pct": 1.01,
-      "recent_high": 7006.0,
-      "breakout_pct": -0.76,
-      "flagged": false
     },
     {
       "symbol": "UPST",
@@ -819,6 +819,20 @@
       "flagged": false
     },
     {
+      "symbol": "6481.T",
+      "name": "THK CO LTD",
+      "currency": "JPY",
+      "price": 5515.0,
+      "change_pct": 2.15,
+      "volume": 424800,
+      "average_volume": 1173115,
+      "volume_ratio": 0.36,
+      "gap_pct": -0.04,
+      "recent_high": 5639.0,
+      "breakout_pct": -2.2,
+      "flagged": false
+    },
+    {
       "symbol": "BAC",
       "name": "Bank of America Corporation",
       "currency": "USD",
@@ -830,20 +844,6 @@
       "gap_pct": -0.63,
       "recent_high": 49.35,
       "breakout_pct": -4.3,
-      "flagged": false
-    },
-    {
-      "symbol": "6481.T",
-      "name": "THK CO LTD",
-      "currency": "JPY",
-      "price": 5473.0,
-      "change_pct": 1.37,
-      "volume": 351300,
-      "average_volume": 1173115,
-      "volume_ratio": 0.3,
-      "gap_pct": -0.04,
-      "recent_high": 5639.0,
-      "breakout_pct": -2.94,
       "flagged": false
     }
   ],
