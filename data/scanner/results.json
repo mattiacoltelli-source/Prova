@@ -1,25 +1,11 @@
 {
-  "generated_at": "2026-12-29T22:40:43.373191+00:00",
+  "generated_at": "2026-12-30T00:57:35.533019+00:00",
   "thresholds": {
     "volume_ratio": 2.0,
     "gap_pct": 4.0,
     "breakout_pct": 0.0
   },
   "results": [
-    {
-      "symbol": "6324.T",
-      "name": "HARMONIC DRIVE SYSTEMS",
-      "currency": "JPY",
-      "price": 7100.0,
-      "change_pct": 5.26,
-      "volume": 13555800,
-      "average_volume": 5279695,
-      "volume_ratio": 2.57,
-      "gap_pct": 1.01,
-      "recent_high": 7006.0,
-      "breakout_pct": 1.34,
-      "flagged": true
-    },
     {
       "symbol": "IONQ",
       "name": "IonQ, Inc.",
@@ -161,20 +147,6 @@
       "flagged": false
     },
     {
-      "symbol": "BTC-USD",
-      "name": "Bitcoin USD",
-      "currency": "USD",
-      "price": 47998.69,
-      "change_pct": -1.34,
-      "volume": 19787829248,
-      "average_volume": 24612903278,
-      "volume_ratio": 0.8,
-      "gap_pct": 0.0,
-      "recent_high": 51023.4492,
-      "breakout_pct": -5.93,
-      "flagged": false
-    },
-    {
       "symbol": "LCID",
       "name": "Lucid Group, Inc.",
       "currency": "USD",
@@ -186,20 +158,6 @@
       "gap_pct": 0.12,
       "recent_high": 3.355,
       "breakout_pct": -15.95,
-      "flagged": false
-    },
-    {
-      "symbol": "ETH-USD",
-      "name": "Ethereum USD",
-      "currency": "USD",
-      "price": 1534.27,
-      "change_pct": -1.53,
-      "volume": 6961361920,
-      "average_volume": 9035299476,
-      "volume_ratio": 0.77,
-      "gap_pct": -0.0,
-      "recent_high": 1623.6746,
-      "breakout_pct": -5.51,
       "flagged": false
     },
     {
@@ -270,20 +228,6 @@
       "gap_pct": -0.31,
       "recent_high": 97.56,
       "breakout_pct": -2.93,
-      "flagged": false
-    },
-    {
-      "symbol": "6481.T",
-      "name": "THK CO LTD",
-      "currency": "JPY",
-      "price": 5522.0,
-      "change_pct": 2.28,
-      "volume": 837200,
-      "average_volume": 1173115,
-      "volume_ratio": 0.71,
-      "gap_pct": -0.04,
-      "recent_high": 5639.0,
-      "breakout_pct": -2.07,
       "flagged": false
     },
     {
@@ -511,17 +455,17 @@
       "flagged": false
     },
     {
-      "symbol": "SOL-USD",
-      "name": "Solana USD",
-      "currency": "USD",
-      "price": 59.28,
-      "change_pct": -0.39,
-      "volume": 1288986624,
-      "average_volume": 2242912029,
-      "volume_ratio": 0.57,
-      "gap_pct": 0.0,
-      "recent_high": 63.2027,
-      "breakout_pct": -6.21,
+      "symbol": "6324.T",
+      "name": "HARMONIC DRIVE SYSTEMS",
+      "currency": "JPY",
+      "price": 6887.0,
+      "change_pct": -3.0,
+      "volume": 3290200,
+      "average_volume": 5858830,
+      "volume_ratio": 0.56,
+      "gap_pct": -0.79,
+      "recent_high": 7155.0,
+      "breakout_pct": -3.75,
       "flagged": false
     },
     {
@@ -887,7 +831,34 @@
       "recent_high": 26.4,
       "breakout_pct": -20.04,
       "flagged": false
+    },
+    {
+      "symbol": "6481.T",
+      "name": "THK CO LTD",
+      "currency": "JPY",
+      "price": 5495.0,
+      "change_pct": -0.49,
+      "volume": 103600,
+      "average_volume": 1151060,
+      "volume_ratio": 0.09,
+      "gap_pct": -0.54,
+      "recent_high": 5639.0,
+      "breakout_pct": -2.55,
+      "flagged": false
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "symbol": "BTC-USD",
+      "error": "Campi essenziali mancanti per BTC-USD"
+    },
+    {
+      "symbol": "ETH-USD",
+      "error": "Campi essenziali mancanti per ETH-USD"
+    },
+    {
+      "symbol": "SOL-USD",
+      "error": "Campi essenziali mancanti per SOL-USD"
+    }
+  ]
 }
