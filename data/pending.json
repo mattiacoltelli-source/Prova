@@ -1,6 +1,12 @@
 [
   {
     "asset": "AAPL",
+    "horizon": "1d",
+    "id": "9bc1f6bd-3df0-409e-bed5-969ea31613d9",
+    "target_at": "2026-12-31T00:00:00+00:00"
+  },
+  {
+    "asset": "AAPL",
     "horizon": "1m",
     "id": "07b96000-9d5e-46c6-8f9b-e090f22d0a52",
     "target_at": "2027-01-16T00:00:00+00:00"
@@ -25,8 +31,20 @@
   },
   {
     "asset": "AAPL",
+    "horizon": "1m",
+    "id": "f88a1219-45a9-4a5a-aeeb-1ec93a8b079b",
+    "target_at": "2027-01-29T00:00:00+00:00"
+  },
+  {
+    "asset": "AAPL",
     "horizon": "7d",
     "id": "817852bc-74dc-4c83-a462-11a71654ba6d",
+    "target_at": "2026-12-31T00:00:00+00:00"
+  },
+  {
+    "asset": "AMD",
+    "horizon": "1d",
+    "id": "c67352ca-832e-48f5-af9c-4e8daf5cccfb",
     "target_at": "2026-12-31T00:00:00+00:00"
   },
   {
@@ -50,6 +68,12 @@
   {
     "asset": "AMD",
     "horizon": "1m",
+    "id": "8cadb796-2623-4e24-b7ac-43e08051dc30",
+    "target_at": "2027-01-29T00:00:00+00:00"
+  },
+  {
+    "asset": "AMD",
+    "horizon": "1m",
     "id": "df13e0f3-b309-4a0f-8829-92bd329f5719",
     "target_at": "2027-01-23T00:00:00+00:00"
   },
@@ -61,9 +85,21 @@
   },
   {
     "asset": "MU",
+    "horizon": "1d",
+    "id": "2981d771-89e5-49a3-a539-2568777ee2d9",
+    "target_at": "2026-12-31T00:00:00+00:00"
+  },
+  {
+    "asset": "MU",
     "horizon": "1m",
     "id": "5d60f000-b77d-44ac-b66a-23a97309e048",
     "target_at": "2027-01-23T00:00:00+00:00"
+  },
+  {
+    "asset": "MU",
+    "horizon": "1m",
+    "id": "5f698936-5834-4e54-aaca-125f95bec13e",
+    "target_at": "2027-01-29T00:00:00+00:00"
   },
   {
     "asset": "MU",
@@ -91,9 +127,21 @@
   },
   {
     "asset": "NVDA",
+    "horizon": "1d",
+    "id": "8ee353cb-07c9-4ee5-a552-df01999e0310",
+    "target_at": "2026-12-31T00:00:00+00:00"
+  },
+  {
+    "asset": "NVDA",
     "horizon": "1m",
     "id": "236cb08e-5120-4ce0-95ae-5df119da23d8",
     "target_at": "2027-01-22T00:00:00+00:00"
+  },
+  {
+    "asset": "NVDA",
+    "horizon": "1m",
+    "id": "3336f51b-c434-4b7e-8a85-19fcb0088305",
+    "target_at": "2027-01-29T00:00:00+00:00"
   },
   {
     "asset": "NVDA",
