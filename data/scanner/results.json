@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:08:26.002803+00:00",
+  "generated_at": "2027-01-01T21:27:45.278992+00:00",
   "thresholds": {
     "volume_ratio": 2.0,
     "gap_pct": 4.0,
@@ -43,7 +43,7 @@
       "volume": 41498995,
       "average_volume": 37715595,
       "volume_ratio": 1.1,
-      "gap_pct": 6.12,
+      "gap_pct": 6.17,
       "recent_high": 86.36,
       "breakout_pct": -25.78,
       "flagged": true
@@ -99,7 +99,7 @@
       "volume": 10003486,
       "average_volume": 8694965,
       "volume_ratio": 1.15,
-      "gap_pct": -0.2,
+      "gap_pct": -0.48,
       "recent_high": 60.645,
       "breakout_pct": -10.17,
       "flagged": false
@@ -169,7 +169,7 @@
       "volume": 21487110,
       "average_volume": 24627935,
       "volume_ratio": 0.87,
-      "gap_pct": -0.91,
+      "gap_pct": -0.89,
       "recent_high": 36.32,
       "breakout_pct": -10.68,
       "flagged": false
@@ -183,7 +183,7 @@
       "volume": 46358192,
       "average_volume": 53569310,
       "volume_ratio": 0.87,
-      "gap_pct": -0.47,
+      "gap_pct": -0.28,
       "recent_high": 14.065,
       "breakout_pct": -10.06,
       "flagged": false
@@ -225,7 +225,7 @@
       "volume": 44951872,
       "average_volume": 56692940,
       "volume_ratio": 0.79,
-      "gap_pct": -0.94,
+      "gap_pct": 0.0,
       "recent_high": 1.32,
       "breakout_pct": -21.21,
       "flagged": false
@@ -239,7 +239,7 @@
       "volume": 8273613,
       "average_volume": 10475545,
       "volume_ratio": 0.79,
-      "gap_pct": 0.85,
+      "gap_pct": 0.74,
       "recent_high": 280.66,
       "breakout_pct": -3.95,
       "flagged": false
@@ -295,7 +295,7 @@
       "volume": 24078697,
       "average_volume": 31226155,
       "volume_ratio": 0.77,
-      "gap_pct": -0.05,
+      "gap_pct": -0.02,
       "recent_high": 430.5,
       "breakout_pct": -9.41,
       "flagged": false
@@ -323,7 +323,7 @@
       "volume": 7516849,
       "average_volume": 9953985,
       "volume_ratio": 0.76,
-      "gap_pct": 3.43,
+      "gap_pct": 3.62,
       "recent_high": 111.72,
       "breakout_pct": -15.45,
       "flagged": false
@@ -365,7 +365,7 @@
       "volume": 14956068,
       "average_volume": 20223590,
       "volume_ratio": 0.74,
-      "gap_pct": -0.54,
+      "gap_pct": -0.5,
       "recent_high": 296.38,
       "breakout_pct": -6.31,
       "flagged": false
@@ -379,7 +379,7 @@
       "volume": 26527114,
       "average_volume": 36433000,
       "volume_ratio": 0.73,
-      "gap_pct": -1.81,
+      "gap_pct": -1.8,
       "recent_high": 877.0,
       "breakout_pct": -22.46,
       "flagged": false
@@ -393,7 +393,7 @@
       "volume": 24570834,
       "average_volume": 33693725,
       "volume_ratio": 0.73,
-      "gap_pct": 1.34,
+      "gap_pct": 1.57,
       "recent_high": 6.46,
       "breakout_pct": -30.96,
       "flagged": false
@@ -449,7 +449,7 @@
       "volume": 15737914,
       "average_volume": 22743245,
       "volume_ratio": 0.69,
-      "gap_pct": -0.96,
+      "gap_pct": -0.75,
       "recent_high": 515.64,
       "breakout_pct": -9.56,
       "flagged": false
@@ -463,7 +463,7 @@
       "volume": 27133269,
       "average_volume": 39600285,
       "volume_ratio": 0.69,
-      "gap_pct": -0.33,
+      "gap_pct": -0.32,
       "recent_high": 65.75,
       "breakout_pct": -5.19,
       "flagged": false
@@ -477,7 +477,7 @@
       "volume": 20620335,
       "average_volume": 30524715,
       "volume_ratio": 0.68,
-      "gap_pct": -0.57,
+      "gap_pct": -0.55,
       "recent_high": 299.94,
       "breakout_pct": -6.23,
       "flagged": false
@@ -491,7 +491,7 @@
       "volume": 2080090,
       "average_volume": 3051885,
       "volume_ratio": 0.68,
-      "gap_pct": -0.53,
+      "gap_pct": -0.47,
       "recent_high": 260.5,
       "breakout_pct": -17.37,
       "flagged": false
@@ -533,7 +533,7 @@
       "volume": 57295094,
       "average_volume": 86360445,
       "volume_ratio": 0.66,
-      "gap_pct": -0.48,
+      "gap_pct": -0.42,
       "recent_high": 63.92,
       "breakout_pct": -13.14,
       "flagged": false
@@ -651,6 +651,48 @@
       "flagged": false
     },
     {
+      "symbol": "BTC-USD",
+      "name": "Bitcoin USD",
+      "currency": "USD",
+      "price": 47784.79,
+      "change_pct": -3.17,
+      "volume": 14812020736,
+      "average_volume": 23364081711,
+      "volume_ratio": 0.63,
+      "gap_pct": -0.0,
+      "recent_high": 51629.1289,
+      "breakout_pct": -7.45,
+      "flagged": false
+    },
+    {
+      "symbol": "ETH-USD",
+      "name": "Ethereum USD",
+      "currency": "USD",
+      "price": 1567.29,
+      "change_pct": -1.69,
+      "volume": 5438516736,
+      "average_volume": 8709208289,
+      "volume_ratio": 0.62,
+      "gap_pct": 0.0,
+      "recent_high": 1655.9713,
+      "breakout_pct": -5.36,
+      "flagged": false
+    },
+    {
+      "symbol": "SOL-USD",
+      "name": "Solana USD",
+      "currency": "USD",
+      "price": 59.2,
+      "change_pct": -1.15,
+      "volume": 1288722432,
+      "average_volume": 2082667442,
+      "volume_ratio": 0.62,
+      "gap_pct": -0.0,
+      "recent_high": 62.691,
+      "breakout_pct": -5.57,
+      "flagged": false
+    },
+    {
       "symbol": "MSFT",
       "name": "Microsoft Corporation",
       "currency": "USD",
@@ -743,7 +785,7 @@
       "volume": 2719916,
       "average_volume": 5288650,
       "volume_ratio": 0.51,
-      "gap_pct": -1.33,
+      "gap_pct": -1.05,
       "recent_high": 199.69,
       "breakout_pct": -14.09,
       "flagged": false
@@ -771,7 +813,7 @@
       "volume": 2024284,
       "average_volume": 4072010,
       "volume_ratio": 0.5,
-      "gap_pct": -0.69,
+      "gap_pct": -0.8,
       "recent_high": 191.56,
       "breakout_pct": -7.03,
       "flagged": false
@@ -799,7 +841,7 @@
       "volume": 55290149,
       "average_volume": 110925895,
       "volume_ratio": 0.5,
-      "gap_pct": 0.52,
+      "gap_pct": 0.49,
       "recent_high": 159.9,
       "breakout_pct": -4.73,
       "flagged": false
@@ -841,24 +883,11 @@
       "volume": 3230892,
       "average_volume": 9257165,
       "volume_ratio": 0.35,
-      "gap_pct": -0.12,
+      "gap_pct": -0.1,
       "recent_high": 26.39,
       "breakout_pct": -20.88,
       "flagged": false
     }
   ],
-  "errors": [
-    {
-      "symbol": "BTC-USD",
-      "error": "Campi essenziali mancanti per BTC-USD"
-    },
-    {
-      "symbol": "ETH-USD",
-      "error": "Campi essenziali mancanti per ETH-USD"
-    },
-    {
-      "symbol": "SOL-USD",
-      "error": "Campi essenziali mancanti per SOL-USD"
-    }
-  ]
+  "errors": []
 }
