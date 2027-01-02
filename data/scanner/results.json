@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:39:41.892653+00:00",
+  "generated_at": "2027-01-02T00:55:41.294759+00:00",
   "thresholds": {
     "volume_ratio": 2.0,
     "gap_pct": 4.0,
@@ -497,20 +497,6 @@
       "flagged": false
     },
     {
-      "symbol": "BTC-USD",
-      "name": "Bitcoin USD",
-      "currency": "USD",
-      "price": 47783.05,
-      "change_pct": -3.52,
-      "volume": 15980475392,
-      "average_volume": 23364081711,
-      "volume_ratio": 0.68,
-      "gap_pct": -0.0,
-      "recent_high": 51629.1289,
-      "breakout_pct": -7.45,
-      "flagged": false
-    },
-    {
       "symbol": "AMZN",
       "name": "Amazon.com, Inc.",
       "currency": "USD",
@@ -536,20 +522,6 @@
       "gap_pct": -0.61,
       "recent_high": 211.975,
       "breakout_pct": -16.91,
-      "flagged": false
-    },
-    {
-      "symbol": "ETH-USD",
-      "name": "Ethereum USD",
-      "currency": "USD",
-      "price": 1568.49,
-      "change_pct": -2.28,
-      "volume": 5805390848,
-      "average_volume": 8709208289,
-      "volume_ratio": 0.67,
-      "gap_pct": 0.0,
-      "recent_high": 1655.9713,
-      "breakout_pct": -5.28,
       "flagged": false
     },
     {
@@ -606,20 +578,6 @@
       "gap_pct": -0.01,
       "recent_high": 354.7,
       "breakout_pct": -4.9,
-      "flagged": false
-    },
-    {
-      "symbol": "SOL-USD",
-      "name": "Solana USD",
-      "currency": "USD",
-      "price": 59.35,
-      "change_pct": -1.13,
-      "volume": 1356609536,
-      "average_volume": 2082667442,
-      "volume_ratio": 0.65,
-      "gap_pct": -0.0,
-      "recent_high": 62.691,
-      "breakout_pct": -5.33,
       "flagged": false
     },
     {
@@ -889,5 +847,18 @@
       "flagged": false
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "symbol": "BTC-USD",
+      "error": "Campi essenziali mancanti per BTC-USD"
+    },
+    {
+      "symbol": "ETH-USD",
+      "error": "Campi essenziali mancanti per ETH-USD"
+    },
+    {
+      "symbol": "SOL-USD",
+      "error": "Campi essenziali mancanti per SOL-USD"
+    }
+  ]
 }
